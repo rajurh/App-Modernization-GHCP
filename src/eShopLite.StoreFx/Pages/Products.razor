@@ -1,0 +1,50 @@
+@page "/products"
+@inject IStoreService StoreService
+
+<PageTitle>Products</PageTitle>
+
+<main aria-labelledby="title">
+    <h2 id="title">Products</h2>
+    <h3>This component demonstrates showing products data</h3>
+
+    @if (products == null)
+    {
+        <p><em>Loading...</em></p>
+    }
+    else
+    {
+        <table class="table">
+            <thead>
+                <tr>
+                    <th>Products ID</th>
+                    <th>Image</th>
+                    <th>Details</th>
+                    <th>Price (USD)</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var product in products)
+                {
+                    <tr>
+                        <td>@product.Id</td>
+                        <td><img src="/images/@product.ImageUrl" alt="@product.Name" width="150"></td>
+                        <td>
+                            <strong>@product.Name</strong><br>
+                            @product.Description
+                        </td>
+                        <td>USD @product.Price</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    }
+</main>
+
+@code {
+    private IEnumerable<Product>? products;
+
+    protected override void OnInitialized()
+    {
+        products = StoreService.GetProducts();
+    }
+}

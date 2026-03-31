@@ -1,0 +1,49 @@
+@page "/stores"
+@inject IStoreService StoreService
+
+<PageTitle>Stores</PageTitle>
+
+<main aria-labelledby="title">
+    <h2 id="title">Stores</h2>
+    <h3>This component demonstrates showing stores data</h3>
+
+    @if (stores == null)
+    {
+        <p><em>Loading...</em></p>
+    }
+    else
+    {
+        <table class="table">
+            <thead>
+                <tr>
+                    <th>Store ID</th>
+                    <th>Name</th>
+                    <th>City</th>
+                    <th>State</th>
+                    <th>Hours</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var store in stores)
+                {
+                    <tr>
+                        <td>@store.Id</td>
+                        <td>@store.Name</td>
+                        <td>@store.City</td>
+                        <td>@store.State</td>
+                        <td>@store.Hours</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    }
+</main>
+
+@code {
+    private IEnumerable<StoreInfo>? stores;
+
+    protected override void OnInitialized()
+    {
+        stores = StoreService.GetStores();
+    }
+}

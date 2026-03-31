@@ -1,0 +1,40 @@
+<nav class="navbar navbar-expand-sm navbar-toggleable-sm navbar-dark bg-dark">
+    <div class="container">
+        <a class="navbar-brand" href="/">eShopLite</a>
+        <button type="button" class="navbar-toggler" @onclick="ToggleNavMenu" 
+                aria-controls="navbarSupportedContent" aria-expanded="@NavMenuExpanded" 
+                aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="@NavMenuCssClass navbar-collapse d-sm-inline-flex justify-content-between">
+            <ul class="navbar-nav flex-grow-1">
+                <li class="nav-item">
+                    <NavLink class="nav-link" href="" Match="NavLinkMatch.All">
+                        Home
+                    </NavLink>
+                </li>
+                <li class="nav-item">
+                    <NavLink class="nav-link" href="products">
+                        Products
+                    </NavLink>
+                </li>
+                <li class="nav-item">
+                    <NavLink class="nav-link" href="stores">
+                        Stores
+                    </NavLink>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+@code {
+    private bool NavMenuExpanded = false;
+
+    private string? NavMenuCssClass => NavMenuExpanded ? "collapse" : null;
+
+    private void ToggleNavMenu()
+    {
+        NavMenuExpanded = !NavMenuExpanded;
+    }
+}
