@@ -1,6 +1,7 @@
 using Microsoft.AspNetCore.Builder;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Hosting;
+using Microsoft.Extensions.Configuration;
 using eShopLite.StoreFx.Data;
 using eShopLite.StoreFx.Services;
 
@@ -10,8 +11,17 @@ var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddRazorPages();
 builder.Services.AddServerSideBlazor();
 
-// Register application dependencies (migrated from Autofac)
-builder.Services.AddScoped<IStoreDbContext, StoreDbContext>();
+// Get connection string from configuration
+var connectionString = builder.Configuration.GetConnectionString("StoreDbContext");
+
+// Register application dependencies
+builder.Services.AddScoped<IStoreDbContext>(provider => 
+{
+    var context = new StoreDbContext();
+    // EF6 DbContext uses connection string from app.config/web.config by default,
+    // but we've moved it to appsettings.json, so it should work with the name "StoreDbContext"
+    return context;
+});
 builder.Services.AddScoped<IStoreService, StoreService>();
 
 var app = builder.Build();

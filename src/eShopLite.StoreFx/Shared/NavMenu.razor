@@ -6,7 +6,7 @@
                 aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
         </button>
-        <div class="@NavMenuCssClass navbar-collapse d-sm-inline-flex justify-content-between">
+        <div class="@NavMenuCssClass navbar-collapse d-sm-inline-flex justify-content-between" id="navbarSupportedContent">
             <ul class="navbar-nav flex-grow-1">
                 <li class="nav-item">
                     <NavLink class="nav-link" href="" Match="NavLinkMatch.All">
@@ -31,7 +31,7 @@
 @code {
     private bool NavMenuExpanded = false;
 
-    private string? NavMenuCssClass => NavMenuExpanded ? "collapse" : null;
+    private string NavMenuCssClass => NavMenuExpanded ? "" : "collapse";
 
     private void ToggleNavMenu()
     {
