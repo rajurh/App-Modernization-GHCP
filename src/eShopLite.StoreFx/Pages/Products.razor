@@ -1,0 +1,31 @@
+@page "/products"
+@inject eShopLite.StoreFx.Services.IStoreService StoreService
+
+<h3>Products</h3>
+
+@if (products == null)
+{
+    <p><em>Loading...</em></p>
+}
+else if (!products.Any())
+{
+    <p>No products available.</p>
+}
+else
+{
+    <ul>
+        @foreach (var p in products)
+        {
+            <li>@p.Name - @p.Price.ToString("C")</li>
+        }
+    </ul>
+}
+
+@code {
+    private List<eShopLite.StoreFx.Models.Product>? products;
+
+    protected override void OnInitialized()
+    {
+        products = StoreService.GetProducts().ToList();
+    }
+}
