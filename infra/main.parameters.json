@@ -1,0 +1,39 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentParameters.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "environmentName": {
+      "value": "eshoplite-env"
+    },
+    "containerAppName": {
+      "value": "eshoplite-store"
+    },
+    "location": {
+      "value": "eastus"
+    },
+    "containerImage": {
+      "value": "YOUR_ACR_NAME.azurecr.io/eshoplite-store:latest"
+    },
+    "containerRegistry": {
+      "value": "YOUR_ACR_NAME.azurecr.io"
+    },
+    "minReplicas": {
+      "value": 1
+    },
+    "maxReplicas": {
+      "value": 3
+    },
+    "cpuCore": {
+      "value": "0.5"
+    },
+    "memorySize": {
+      "value": "1Gi"
+    },
+    "externalIngress": {
+      "value": true
+    },
+    "targetPort": {
+      "value": 8080
+    }
+  }
+}

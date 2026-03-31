@@ -1,0 +1,83 @@
+name: Deploy to Azure Container Apps
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+  workflow_dispatch:
+
+env:
+  AZURE_CONTAINER_REGISTRY: YOUR_ACR_NAME # Set your ACR name
+  CONTAINER_IMAGE_NAME: eshoplite-store
+  RESOURCE_GROUP: eshoplite-rg
+  CONTAINER_APP_NAME: eshoplite-store
+  DOTNET_VERSION: '10.0.x'
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+    
+    steps:
+    - name: Checkout code
+      uses: actions/checkout@v4
+
+    - name: Setup .NET
+      uses: actions/setup-dotnet@v4
+      with:
+        dotnet-version: ${{ env.DOTNET_VERSION }}
+
+    - name: Restore dependencies
+      run: dotnet restore src/eShopLite.StoreFx/eShopLite.StoreFx.csproj
+
+    - name: Build
+      run: dotnet build src/eShopLite.StoreFx/eShopLite.StoreFx.csproj --configuration Release --no-restore
+
+    - name: Test
+      run: dotnet test src/eShopLite.StoreFx/eShopLite.StoreFx.csproj --configuration Release --no-build --verbosity normal
+
+    - name: Log in to Azure
+      uses: azure/login@v2
+      with:
+        creds: ${{ secrets.AZURE_CREDENTIALS }}
+
+    - name: Log in to Azure Container Registry
+      uses: azure/docker-login@v2
+      with:
+        login-server: ${{ env.AZURE_CONTAINER_REGISTRY }}.azurecr.io
+        username: ${{ secrets.ACR_USERNAME }}
+        password: ${{ secrets.ACR_PASSWORD }}
+
+    - name: Build and push Docker image
+      run: |
+        docker build -t ${{ env.AZURE_CONTAINER_REGISTRY }}.azurecr.io/${{ env.CONTAINER_IMAGE_NAME }}:${{ github.sha }} .
+        docker build -t ${{ env.AZURE_CONTAINER_REGISTRY }}.azurecr.io/${{ env.CONTAINER_IMAGE_NAME }}:latest .
+        docker push ${{ env.AZURE_CONTAINER_REGISTRY }}.azurecr.io/${{ env.CONTAINER_IMAGE_NAME }}:${{ github.sha }}
+        docker push ${{ env.AZURE_CONTAINER_REGISTRY }}.azurecr.io/${{ env.CONTAINER_IMAGE_NAME }}:latest
+
+    - name: Deploy infrastructure
+      uses: azure/arm-deploy@v2
+      with:
+        subscriptionId: ${{ secrets.AZURE_SUBSCRIPTION_ID }}
+        resourceGroupName: ${{ env.RESOURCE_GROUP }}
+        template: ./infra/main.bicep
+        parameters: >
+          containerImage=${{ env.AZURE_CONTAINER_REGISTRY }}.azurecr.io/${{ env.CONTAINER_IMAGE_NAME }}:${{ github.sha }}
+          containerRegistry=${{ env.AZURE_CONTAINER_REGISTRY }}.azurecr.io
+          containerRegistryUsername=${{ secrets.ACR_USERNAME }}
+          containerRegistryPassword=${{ secrets.ACR_PASSWORD }}
+        deploymentName: eshoplite-deployment-${{ github.run_number }}
+
+    - name: Get Container App URL
+      id: get-url
+      run: |
+        FQDN=$(az containerapp show \
+          --name ${{ env.CONTAINER_APP_NAME }} \
+          --resource-group ${{ env.RESOURCE_GROUP }} \
+          --query properties.configuration.ingress.fqdn \
+          --output tsv)
+        echo "CONTAINER_APP_URL=https://$FQDN" >> $GITHUB_OUTPUT
+        echo "::notice::Container App deployed to https://$FQDN"
+
+    - name: Azure logout
+      run: az logout
