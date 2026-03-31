@@ -2,6 +2,7 @@ using Microsoft.AspNetCore.Builder;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Hosting;
 using Microsoft.Extensions.Configuration;
+using Microsoft.EntityFrameworkCore;
 using eShopLite.StoreFx.Data;
 using eShopLite.StoreFx.Services;
 
@@ -11,20 +12,22 @@ var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddRazorPages();
 builder.Services.AddServerSideBlazor();
 
-// Get connection string from configuration
-var connectionString = builder.Configuration.GetConnectionString("StoreDbContext");
+// Configure EF Core with SQLite
+builder.Services.AddDbContext<StoreDbContext>(options =>
+    options.UseSqlite(builder.Configuration.GetConnectionString("StoreDbContext")));
 
 // Register application dependencies
-builder.Services.AddScoped<IStoreDbContext>(provider => 
-{
-    var context = new StoreDbContext();
-    // EF6 DbContext uses connection string from app.config/web.config by default,
-    // but we've moved it to appsettings.json, so it should work with the name "StoreDbContext"
-    return context;
-});
+builder.Services.AddScoped<IStoreDbContext>(provider => provider.GetRequiredService<StoreDbContext>());
 builder.Services.AddScoped<IStoreService, StoreService>();
 
 var app = builder.Build();
+
+// Ensure database is created and seeded
+using (var scope = app.Services.CreateScope())
+{
+    var context = scope.ServiceProvider.GetRequiredService<StoreDbContext>();
+    context.Database.EnsureCreated();
+}
 
 // Configure the HTTP request pipeline
 if (!app.Environment.IsDevelopment())
