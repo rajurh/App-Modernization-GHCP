@@ -18,3 +18,8 @@
 
 ✅ Infrastructure setup complete — Migrated connection string to appsettings.json, added EntityFramework 6.5.2 package, prepared DI registration templates in Program.cs. Built-in DI replaces Autofac. Core project builds successfully.
 
+
+## [2026-05-21 22:04] 04.02-data-layer
+
+✅ Data layer migrated — StoreDbContext and models (Product, StoreInfo) copied to Core project. Updated for .NET Core: removed Database.SetInitializer, refactored seeding to SeedDatabase() method, added connection string DI. Newtonsoft.Json 13.0.4 added. Builds successfully.
+

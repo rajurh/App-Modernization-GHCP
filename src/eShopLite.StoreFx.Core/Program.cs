@@ -1,4 +1,6 @@
 
+using eShopLite.StoreFx.Core.Data;
+
 var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddSystemWebAdapters();
 builder.Services.AddHttpForwarder();
@@ -7,13 +9,11 @@ builder.Services.AddHttpForwarder();
 builder.Services.AddControllersWithViews();
 
 // Register Entity Framework 6 DbContext
-// Note: StoreDbContext will be migrated in subtask 04.02
-// Note: IStoreDbContext and StoreDbContext interfaces/classes will be added when data layer is migrated
-// builder.Services.AddScoped<IStoreDbContext, StoreDbContext>(serviceProvider =>
-// {
-//     var connectionString = builder.Configuration.GetConnectionString("StoreDbContext");
-//     return new StoreDbContext(connectionString);
-// });
+builder.Services.AddScoped<IStoreDbContext, StoreDbContext>(serviceProvider =>
+{
+    var connectionString = builder.Configuration.GetConnectionString("StoreDbContext");
+    return new StoreDbContext(connectionString);
+});
 
 // Register business services
 // Note: IStoreService and StoreService will be migrated in subtask 04.03
