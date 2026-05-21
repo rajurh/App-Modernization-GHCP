@@ -2,6 +2,8 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 
+using Microsoft.EntityFrameworkCore;
+
 using eShopLite.StoreFx.Core.Data;
 using eShopLite.StoreFx.Core.Models;
 
