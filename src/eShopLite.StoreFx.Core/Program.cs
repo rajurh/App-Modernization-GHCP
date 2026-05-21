@@ -6,6 +6,19 @@ builder.Services.AddHttpForwarder();
 // Add services to the container.
 builder.Services.AddControllersWithViews();
 
+// Register Entity Framework 6 DbContext
+// Note: StoreDbContext will be migrated in subtask 04.02
+// Note: IStoreDbContext and StoreDbContext interfaces/classes will be added when data layer is migrated
+// builder.Services.AddScoped<IStoreDbContext, StoreDbContext>(serviceProvider =>
+// {
+//     var connectionString = builder.Configuration.GetConnectionString("StoreDbContext");
+//     return new StoreDbContext(connectionString);
+// });
+
+// Register business services
+// Note: IStoreService and StoreService will be migrated in subtask 04.03
+// builder.Services.AddScoped<IStoreService, StoreService>();
+
 var app = builder.Build();
 
 if (!app.Environment.IsDevelopment())

@@ -15,4 +15,33 @@ Incrementally migrate backend infrastructure and API layer from eShopLite.StoreF
 
 This task will be broken into subtasks during execution based on controller groups, feature areas, and dependency layers. The old Framework project remains live and deployable throughout this entire phase.
 
+## Research Findings
+
+### Project Structure Analysis
+**Core Files**:
+- `Global.asax.cs` — Application startup (19 issues: Autofac, routing, filters, API changes)
+- `Data\StoreDbContext.cs` — EF6 DbContext (1 issue: EF initialization)
+- `Controllers\HomeController.cs` — Single controller (14 API incompatibilities)
+- `Services\StoreService.cs` — Business logic service
+- `Models\Product.cs`, `Models\StoreInfo.cs` — Domain models
+- `App_Start\BundleConfig.cs` — Bundling config (27 issues, needs replacement)
+- `App_Start\FilterConfig.cs` — Filter registration (5 issues)
+- `App_Start\RouteConfig.cs` — Route registration (11 issues)
+
+### Assessment Issues Summary
+- **97 total issues** across 8 files
+- **Global.asax.cs**: 19 issues (Autofac DI, routing, filters, API changes)
+- **BundleConfig.cs**: 27 issues (System.Web.Optimization not supported)
+- **RouteConfig.cs**: 11 issues (RouteCollection migration)
+- **FilterConfig.cs**: 5 issues (GlobalFilterCollection migration)
+- **HomeController.cs**: 14 API incompatibilities
+- **StoreDbContext.cs**: 1 issue (EF6 initialization)
+
+### Complexity Signals
+- Single controller (HomeController) — straightforward migration
+- Autofac DI container needs replacement with built-in DI
+- EF6 DbContext needs configuration updates (keep EF6, not migrating to EF Core)
+- System.Web.Optimization bundling needs removal
+- 67 binary incompatible APIs across multiple files
+
 **Done when**: Backend infrastructure and API layer migrated to Core project, controllers and business logic functional, solution builds with zero errors and zero warnings, all backend tests pass

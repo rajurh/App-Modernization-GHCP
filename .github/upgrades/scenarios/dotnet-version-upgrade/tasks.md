@@ -1,17 +1,22 @@
-# .NET 10.0 Upgrade Progress
-**Progress**: 3/7 tasks complete <progress value="43" max="100"></progress> 43%
-**Progress**: 2/7 tasks complete <progress value="29" max="100"></progress> 29%
-**Progress**: 1/7 tasks complete <progress value="14" max="100"></progress> 14%
-**Progress**: 1/7 tasks complete <progress value="14" max="100"></progress> 14%
-**Progress**: 0/7 tasks complete <progress value="0" max="100"></progress> 0%
-**Progress**: 0/7 tasks complete <progress value="0" max="100"></progress> 0%
+# Migration Progress
+
+**Progress**: 4/12 tasks complete <progress value="33" max="100"></progress> 33%
+**Status**: In Progress - Task 04-migrate-eshoplite-core
+
+## Tasks
 
 - ✅ 01-prerequisites: Verify upgrade prerequisites ([Content](tasks/01-prerequisites/task.md), [Progress](tasks/01-prerequisites/progress-details.md))
 - ✅ 02-convert-sdk-style: Convert project to SDK-style format ([Content](tasks/02-convert-sdk-style/task.md), [Progress](tasks/02-convert-sdk-style/progress-details.md))
-- 🔄 02-convert-sdk-style: Convert project to SDK-style format ([Content](tasks/02-convert-sdk-style/task.md))
 - ✅ 03-scaffold-eshoplite-core: Scaffold new ASP.NET Core project ([Content](tasks/03-scaffold-eshoplite-core/task.md), [Progress](tasks/03-scaffold-eshoplite-core/progress-details.md))
-- 🔲 03-scaffold-eshoplite-core: Scaffold new ASP.NET Core project
-- 🔲 04-migrate-eshoplite-core: Migrate web application to ASP.NET Core
-- 🔲 05-migrate-blazor: Migrate front-end from MVC to Blazor
-- 🔲 06-migrate-sqlite: Transition database from SQL Express to SQLite
-- 🔲 07-final-validation: Final validation and documentation
+- 🔄 04-migrate-eshoplite-core: Migrate web application to ASP.NET Core ([Content](tasks/04-migrate-eshoplite-core/task.md))
+   - ✅ 04.01-infrastructure: Migrate infrastructure and configuration ([Content](tasks/04.01-infrastructure/task.md), [Progress](tasks/04.01-infrastructure/progress-details.md))
+   - 🔲 04.02-data-layer: Migrate data access layer
+   - 🔲 04.03-business-logic: Migrate business logic services
+   - 🔲 04.04-controllers: Migrate MVC controller
+   - 🔲 04.05-remove-bundling: Remove System.Web.Optimization bundling
+   - 🔲 04.06-validation: Final backend validation
+- 🔲 05-migrate-blazor: Migrate front-end from MVC to Blazor ([Content](tasks/05-migrate-blazor/task.md))
+- 🔲 06-migrate-sqlite: Transition database from SQL Express to SQLite ([Content](tasks/06-migrate-sqlite/task.md))
+- 🔲 07-final-validation: Final validation and documentation ([Content](tasks/07-final-validation/task.md))
+
+**Legend**: ✅ Complete | 🔄 In Progress | 🔲 Pending | ⚠️ Blocked | ❌ Failed

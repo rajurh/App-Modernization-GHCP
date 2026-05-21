@@ -13,3 +13,8 @@
 
 ✅ ASP.NET Core project scaffolded — Created eShopLite.StoreFx.Core (net10.0) with YARP reverse proxy. Configured to forward requests to old app at http://localhost:59274. SystemWebAdapters 2.3.0 and YARP 2.3.0 packages added. Solution builds successfully. Ready for incremental migration.
 
+
+## [2026-05-21 22:01] 04.01-infrastructure
+
+✅ Infrastructure setup complete — Migrated connection string to appsettings.json, added EntityFramework 6.5.2 package, prepared DI registration templates in Program.cs. Built-in DI replaces Autofac. Core project builds successfully.
+
