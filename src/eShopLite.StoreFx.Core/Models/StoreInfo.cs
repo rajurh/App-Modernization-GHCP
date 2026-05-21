@@ -7,12 +7,12 @@ namespace eShopLite.StoreFx.Core.Models
         [JsonProperty("id")]
         public int Id { get; set; }
         [JsonProperty("name")]
-        public string Name { get; set; }
+        public string? Name { get; set; }
         [JsonProperty("city")]
-        public string City { get; set; }
+        public string? City { get; set; }
         [JsonProperty("state")]
-        public string State { get; set; }
+        public string? State { get; set; }
         [JsonProperty("hours")]
-        public string Hours { get; set; }
+        public string? Hours { get; set; }
     }
 }

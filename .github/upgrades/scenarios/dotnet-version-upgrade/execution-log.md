@@ -38,3 +38,8 @@
 
 ✅ Bundling removal verified — No System.Web.Optimization references in Core project. BundleConfig.cs never migrated (by design). Static file middleware already configured. Blazor (Task 05) will handle assets directly without bundling.
 
+
+## [2026-05-21 22:15] 04.06-validation
+
+✅ Backend validation complete — Fixed 10 nullable reference warnings in models, DbContext, and Program.cs. Both projects build with zero errors and zero warnings. Controllers registered and routable. DI chain validated. Backend migration complete and ready for Blazor front-end.
+

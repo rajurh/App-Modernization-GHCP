@@ -12,7 +12,8 @@ builder.Services.AddControllersWithViews();
 // Register Entity Framework 6 DbContext
 builder.Services.AddScoped<IStoreDbContext, StoreDbContext>(serviceProvider =>
 {
-    var connectionString = builder.Configuration.GetConnectionString("StoreDbContext");
+    var connectionString = builder.Configuration.GetConnectionString("StoreDbContext") 
+        ?? throw new InvalidOperationException("Connection string 'StoreDbContext' not found.");
     return new StoreDbContext(connectionString);
 });
 

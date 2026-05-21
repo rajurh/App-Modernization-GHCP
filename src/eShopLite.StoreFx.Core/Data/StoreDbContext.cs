@@ -21,8 +21,8 @@ namespace eShopLite.StoreFx.Core.Data
             // Database seeding will be handled via EF Core migrations or manual seeding logic
         }
 
-        public DbSet<Product> Products { get; set; }
-        public DbSet<StoreInfo> Stores { get; set; }
+        public DbSet<Product> Products { get; set; } = null!;
+        public DbSet<StoreInfo> Stores { get; set; } = null!;
 
         protected override void OnModelCreating(DbModelBuilder modelBuilder)
         {
