@@ -1,0 +1,2282 @@
+{
+  "settings": {
+    "components": {
+      "code": true,
+      "binaries": false
+    },
+    "targetId": "net10.0",
+    "targetDisplayName": ".NETCoreApp,Version=v10.0"
+  },
+  "analysisStartTime": "2026-05-21T09:06:10.97367Z",
+  "analysisEndTime": "2026-05-21T09:06:16.6330527Z",
+  "privacyModeHelpUrl": "https://go.microsoft.com/fwlink/?linkid=2270980",
+  "stats": {
+    "summary": {
+      "projects": 1,
+      "issues": 15,
+      "incidents": 97,
+      "effort": 97
+    },
+    "charts": {
+      "severity": {
+        "Mandatory": 89,
+        "Optional": 1,
+        "Potential": 7,
+        "Information": 0
+      },
+      "category": {
+        "NuGet": 17,
+        "Project": 2,
+        "Feature": 9,
+        "Api": 69
+      }
+    }
+  },
+  "projects": [
+    {
+      "path": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+      "startingProject": true,
+      "issues": 14,
+      "storyPoints": 97,
+      "properties": {
+        "appName": "eShopLite.StoreFx",
+        "projectKind": "Wap",
+        "frameworks": [
+          "net48"
+        ],
+        "languages": [
+          "C#"
+        ],
+        "tools": [
+          "MSBuild"
+        ],
+        "isSdkStyle": false,
+        "numberOfFiles": 87,
+        "numberOfCodeFiles": 16,
+        "linesTotal": 97838,
+        "linesOfCode": 512,
+        "totalApiScanned": 372,
+        "minLinesOfCodeToChange": 69,
+        "maxLinesOfCodeToChange": 69
+      },
+      "ruleInstances": [
+        {
+          "incidentId": "b0c30671-71e7-47ed-8217-051d92453ead",
+          "ruleId": "NuGet.0002",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Antlr, 3.5.0.2\n\nRecommendation:\n\nRemove Antlr, and replace with new package Antlr4 4.6.6",
+              "protected": "Antlr, 3.5.0.2\n\nRecommendation:\n\nRemove Antlr, and replace with new package Antlr4 4.6.6"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+            "snippet": "Antlr, 3.5.0.2\n\nRecommendation:\n\nRemove Antlr, and replace with new package Antlr4 4.6.6",
+            "protectedSnippet": "Antlr, 3.5.0.2\n\nRecommendation:\n\nRemove Antlr, and replace with new package Antlr4 4.6.6",
+            "label": "Antlr 3.5.0.2",
+            "properties": {
+              "PackageId": "Antlr",
+              "PackageVersion": "3.5.0.2",
+              "PackageNewVersion": null,
+              "PackageReplacements": "Replace with new package Antlr4=4.6.6"
+            }
+          }
+        },
+        {
+          "incidentId": "aa3e7384-0f3a-48d0-be5c-406c027f99a3",
+          "ruleId": "NuGet.0001",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Autofac.Mvc5, 6.1.0\n\nRecommendation:\n\nNo supported version found",
+              "protected": "Autofac.Mvc5, 6.1.0\n\nRecommendation:\n\nNo supported version found"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+            "snippet": "Autofac.Mvc5, 6.1.0\n\nRecommendation:\n\nNo supported version found",
+            "protectedSnippet": "Autofac.Mvc5, 6.1.0\n\nRecommendation:\n\nNo supported version found",
+            "label": "Autofac.Mvc5 6.1.0",
+            "properties": {
+              "PackageId": "Autofac.Mvc5",
+              "PackageVersion": "6.1.0",
+              "PackageNewVersion": null,
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "945c832b-f9ae-4725-81d0-28bed07fce4d",
+          "ruleId": "NuGet.0002",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "EntityFramework, 6.5.1\n\nRecommendation:\n\nRemove EntityFramework, and replace with new package EntityFramework 6.5.2",
+              "protected": "EntityFramework, 6.5.1\n\nRecommendation:\n\nRemove EntityFramework, and replace with new package EntityFramework 6.5.2"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+            "snippet": "EntityFramework, 6.5.1\n\nRecommendation:\n\nRemove EntityFramework, and replace with new package EntityFramework 6.5.2",
+            "protectedSnippet": "EntityFramework, 6.5.1\n\nRecommendation:\n\nRemove EntityFramework, and replace with new package EntityFramework 6.5.2",
+            "label": "EntityFramework 6.5.1",
+            "properties": {
+              "PackageId": "EntityFramework",
+              "PackageVersion": "6.5.1",
+              "PackageNewVersion": "6.5.2",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "85b47d47-e08e-43e8-ab0c-9a386c6d645f",
+          "ruleId": "NuGet.0003",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.AspNet.Mvc, 5.3.0\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+              "protected": "Microsoft.AspNet.Mvc, 5.3.0\n\nRecommendation:\n\nPackage functionality included with new framework reference"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+            "snippet": "Microsoft.AspNet.Mvc, 5.3.0\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+            "protectedSnippet": "Microsoft.AspNet.Mvc, 5.3.0\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+            "label": "Microsoft.AspNet.Mvc 5.3.0",
+            "properties": {
+              "PackageId": "Microsoft.AspNet.Mvc",
+              "PackageVersion": "5.3.0",
+              "PackageNewVersion": null,
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "6d3bc58b-f9af-496f-a27e-0cd3738adf68",
+          "ruleId": "NuGet.0003",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.AspNet.Razor, 3.3.0\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+              "protected": "Microsoft.AspNet.Razor, 3.3.0\n\nRecommendation:\n\nPackage functionality included with new framework reference"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+            "snippet": "Microsoft.AspNet.Razor, 3.3.0\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+            "protectedSnippet": "Microsoft.AspNet.Razor, 3.3.0\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+            "label": "Microsoft.AspNet.Razor 3.3.0",
+            "properties": {
+              "PackageId": "Microsoft.AspNet.Razor",
+              "PackageVersion": "3.3.0",
+              "PackageNewVersion": null,
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "66cef670-0db8-49b5-a8cb-488064064c6e",
+          "ruleId": "NuGet.0001",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.AspNet.Web.Optimization, 1.1.3\n\nRecommendation:\n\nNo supported version found",
+              "protected": "Microsoft.AspNet.Web.Optimization, 1.1.3\n\nRecommendation:\n\nNo supported version found"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+            "snippet": "Microsoft.AspNet.Web.Optimization, 1.1.3\n\nRecommendation:\n\nNo supported version found",
+            "protectedSnippet": "Microsoft.AspNet.Web.Optimization, 1.1.3\n\nRecommendation:\n\nNo supported version found",
+            "label": "Microsoft.AspNet.Web.Optimization 1.1.3",
+            "properties": {
+              "PackageId": "Microsoft.AspNet.Web.Optimization",
+              "PackageVersion": "1.1.3",
+              "PackageNewVersion": null,
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "cbd30ec8-c179-420f-ab57-6ea149b67b49",
+          "ruleId": "NuGet.0003",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.AspNet.WebPages, 3.3.0\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+              "protected": "Microsoft.AspNet.WebPages, 3.3.0\n\nRecommendation:\n\nPackage functionality included with new framework reference"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+            "snippet": "Microsoft.AspNet.WebPages, 3.3.0\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+            "protectedSnippet": "Microsoft.AspNet.WebPages, 3.3.0\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+            "label": "Microsoft.AspNet.WebPages 3.3.0",
+            "properties": {
+              "PackageId": "Microsoft.AspNet.WebPages",
+              "PackageVersion": "3.3.0",
+              "PackageNewVersion": null,
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "cb864d1d-b3fe-4ff4-af3c-07e05d8418b6",
+          "ruleId": "NuGet.0002",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.Bcl.AsyncInterfaces, 9.0.7\n\nRecommendation:\n\nRemove Microsoft.Bcl.AsyncInterfaces, and replace with new package Microsoft.Bcl.AsyncInterfaces 10.0.8",
+              "protected": "Microsoft.Bcl.AsyncInterfaces, 9.0.7\n\nRecommendation:\n\nRemove Microsoft.Bcl.AsyncInterfaces, and replace with new package Microsoft.Bcl.AsyncInterfaces 10.0.8"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+            "snippet": "Microsoft.Bcl.AsyncInterfaces, 9.0.7\n\nRecommendation:\n\nRemove Microsoft.Bcl.AsyncInterfaces, and replace with new package Microsoft.Bcl.AsyncInterfaces 10.0.8",
+            "protectedSnippet": "Microsoft.Bcl.AsyncInterfaces, 9.0.7\n\nRecommendation:\n\nRemove Microsoft.Bcl.AsyncInterfaces, and replace with new package Microsoft.Bcl.AsyncInterfaces 10.0.8",
+            "label": "Microsoft.Bcl.AsyncInterfaces 9.0.7",
+            "properties": {
+              "PackageId": "Microsoft.Bcl.AsyncInterfaces",
+              "PackageVersion": "9.0.7",
+              "PackageNewVersion": "10.0.8",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "00e87402-c26f-4bd1-b3e9-8707bb6584f4",
+          "ruleId": "NuGet.0003",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.CodeDom.Providers.DotNetCompilerPlatform, 4.1.0\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+              "protected": "Microsoft.CodeDom.Providers.DotNetCompilerPlatform, 4.1.0\n\nRecommendation:\n\nPackage functionality included with new framework reference"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+            "snippet": "Microsoft.CodeDom.Providers.DotNetCompilerPlatform, 4.1.0\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+            "protectedSnippet": "Microsoft.CodeDom.Providers.DotNetCompilerPlatform, 4.1.0\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+            "label": "Microsoft.CodeDom.Providers.DotNetCompilerPlatform 4.1.0",
+            "properties": {
+              "PackageId": "Microsoft.CodeDom.Providers.DotNetCompilerPlatform",
+              "PackageVersion": "4.1.0",
+              "PackageNewVersion": null,
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "86ea7528-0dd6-49da-b59f-7ea30bc6028e",
+          "ruleId": "NuGet.0003",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.Web.Infrastructure, 2.0.0\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+              "protected": "Microsoft.Web.Infrastructure, 2.0.0\n\nRecommendation:\n\nPackage functionality included with new framework reference"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+            "snippet": "Microsoft.Web.Infrastructure, 2.0.0\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+            "protectedSnippet": "Microsoft.Web.Infrastructure, 2.0.0\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+            "label": "Microsoft.Web.Infrastructure 2.0.0",
+            "properties": {
+              "PackageId": "Microsoft.Web.Infrastructure",
+              "PackageVersion": "2.0.0",
+              "PackageNewVersion": null,
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "d732103c-19a9-42d1-8ad5-d68c91cbaf88",
+          "ruleId": "NuGet.0002",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Newtonsoft.Json, 13.0.3\n\nRecommendation:\n\nRemove Newtonsoft.Json, and replace with new package Newtonsoft.Json 13.0.4",
+              "protected": "Newtonsoft.Json, 13.0.3\n\nRecommendation:\n\nRemove Newtonsoft.Json, and replace with new package Newtonsoft.Json 13.0.4"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+            "snippet": "Newtonsoft.Json, 13.0.3\n\nRecommendation:\n\nRemove Newtonsoft.Json, and replace with new package Newtonsoft.Json 13.0.4",
+            "protectedSnippet": "Newtonsoft.Json, 13.0.3\n\nRecommendation:\n\nRemove Newtonsoft.Json, and replace with new package Newtonsoft.Json 13.0.4",
+            "label": "Newtonsoft.Json 13.0.3",
+            "properties": {
+              "PackageId": "Newtonsoft.Json",
+              "PackageVersion": "13.0.3",
+              "PackageNewVersion": "13.0.4",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "607a77e2-a31f-4295-af21-50668a3600a1",
+          "ruleId": "NuGet.0003",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "System.Buffers, 4.6.1\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+              "protected": "System.Buffers, 4.6.1\n\nRecommendation:\n\nPackage functionality included with new framework reference"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+            "snippet": "System.Buffers, 4.6.1\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+            "protectedSnippet": "System.Buffers, 4.6.1\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+            "label": "System.Buffers 4.6.1",
+            "properties": {
+              "PackageId": "System.Buffers",
+              "PackageVersion": "4.6.1",
+              "PackageNewVersion": null,
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "d116defc-ff57-4627-a317-0418b8a26e55",
+          "ruleId": "NuGet.0002",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "System.Diagnostics.DiagnosticSource, 9.0.7\n\nRecommendation:\n\nRemove System.Diagnostics.DiagnosticSource, and replace with new package System.Diagnostics.DiagnosticSource 10.0.8",
+              "protected": "System.Diagnostics.DiagnosticSource, 9.0.7\n\nRecommendation:\n\nRemove System.Diagnostics.DiagnosticSource, and replace with new package System.Diagnostics.DiagnosticSource 10.0.8"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+            "snippet": "System.Diagnostics.DiagnosticSource, 9.0.7\n\nRecommendation:\n\nRemove System.Diagnostics.DiagnosticSource, and replace with new package System.Diagnostics.DiagnosticSource 10.0.8",
+            "protectedSnippet": "System.Diagnostics.DiagnosticSource, 9.0.7\n\nRecommendation:\n\nRemove System.Diagnostics.DiagnosticSource, and replace with new package System.Diagnostics.DiagnosticSource 10.0.8",
+            "label": "System.Diagnostics.DiagnosticSource 9.0.7",
+            "properties": {
+              "PackageId": "System.Diagnostics.DiagnosticSource",
+              "PackageVersion": "9.0.7",
+              "PackageNewVersion": "10.0.8",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "12fab41c-48f9-4afc-a9cf-00216f9d43cc",
+          "ruleId": "NuGet.0003",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "System.Memory, 4.6.3\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+              "protected": "System.Memory, 4.6.3\n\nRecommendation:\n\nPackage functionality included with new framework reference"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+            "snippet": "System.Memory, 4.6.3\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+            "protectedSnippet": "System.Memory, 4.6.3\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+            "label": "System.Memory 4.6.3",
+            "properties": {
+              "PackageId": "System.Memory",
+              "PackageVersion": "4.6.3",
+              "PackageNewVersion": null,
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "acd44021-e17c-46f6-b938-c59476c423f8",
+          "ruleId": "NuGet.0003",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "System.Numerics.Vectors, 4.6.1\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+              "protected": "System.Numerics.Vectors, 4.6.1\n\nRecommendation:\n\nPackage functionality included with new framework reference"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+            "snippet": "System.Numerics.Vectors, 4.6.1\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+            "protectedSnippet": "System.Numerics.Vectors, 4.6.1\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+            "label": "System.Numerics.Vectors 4.6.1",
+            "properties": {
+              "PackageId": "System.Numerics.Vectors",
+              "PackageVersion": "4.6.1",
+              "PackageNewVersion": null,
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "4ad40a0f-6d3a-47fa-b5a9-e2832b40f6a0",
+          "ruleId": "NuGet.0003",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "System.Threading.Tasks.Extensions, 4.6.3\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+              "protected": "System.Threading.Tasks.Extensions, 4.6.3\n\nRecommendation:\n\nPackage functionality included with new framework reference"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+            "snippet": "System.Threading.Tasks.Extensions, 4.6.3\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+            "protectedSnippet": "System.Threading.Tasks.Extensions, 4.6.3\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+            "label": "System.Threading.Tasks.Extensions 4.6.3",
+            "properties": {
+              "PackageId": "System.Threading.Tasks.Extensions",
+              "PackageVersion": "4.6.3",
+              "PackageNewVersion": null,
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "4874233f-d985-4f83-a1f6-52e25d825f03",
+          "ruleId": "NuGet.0005",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.AspNet.Web.Optimization, 1.1.3\n\nRecommendation:\n\nShould be replaced.\nRemove Microsoft.AspNet.Web.Optimization, and replace with new package LigerShark.WebOptimizer.Core, 3.0.477",
+              "protected": "Microsoft.AspNet.Web.Optimization, 1.1.3\n\nRecommendation:\n\nShould be replaced.\nRemove Microsoft.AspNet.Web.Optimization, and replace with new package LigerShark.WebOptimizer.Core, 3.0.477"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+            "snippet": "Microsoft.AspNet.Web.Optimization, 1.1.3\n\nRecommendation:\n\nShould be replaced.\nRemove Microsoft.AspNet.Web.Optimization, and replace with new package LigerShark.WebOptimizer.Core, 3.0.477",
+            "protectedSnippet": "Microsoft.AspNet.Web.Optimization, 1.1.3\n\nRecommendation:\n\nShould be replaced.\nRemove Microsoft.AspNet.Web.Optimization, and replace with new package LigerShark.WebOptimizer.Core, 3.0.477",
+            "label": "Microsoft.AspNet.Web.Optimization 1.1.3",
+            "properties": {
+              "PackageId": "Microsoft.AspNet.Web.Optimization",
+              "PackageVersion": "1.1.3",
+              "PackageNewVersion": null,
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "8ddfe601-3383-4e5e-a477-9c5607140a1a",
+          "ruleId": "Project.0001",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj"
+          }
+        },
+        {
+          "incidentId": "132fc6f5-5343-4c93-9a86-6039ffbe7b9d",
+          "ruleId": "Project.0002",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Current target framework: .NETFramework,Version=v4.8\nRecommended target framework: net10.0",
+              "protected": "Current target framework: .NETFramework,Version=v4.8\nRecommended target framework: net10.0"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+            "snippet": "Current target framework: .NETFramework,Version=v4.8\nRecommended target framework: net10.0",
+            "protectedSnippet": "Current target framework: .NETFramework,Version=v4.8\nRecommended target framework: net10.0",
+            "properties": {
+              "CurrentTargetFramework": ".NETFramework,Version=v4.8",
+              "RecommendedTargetFramework": "net10.0"
+            }
+          }
+        },
+        {
+          "incidentId": "1d8fecc6-b49c-4c0a-a390-2f1ada749e9a",
+          "ruleId": "Feature.0001",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\Views\\Shared\\_Layout.cshtml"
+          }
+        },
+        {
+          "incidentId": "7d8735b8-07c3-4666-a10c-c1fc3e87136d",
+          "ruleId": "Feature.0001",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\App_Start\\BundleConfig.cs"
+          }
+        },
+        {
+          "incidentId": "6683b20b-8abe-48cf-b318-d2c2fae65735",
+          "ruleId": "Feature.0006",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\Global.asax.cs"
+          }
+        },
+        {
+          "incidentId": "6eb5149e-9652-4964-8e98-23100e4cd90d",
+          "ruleId": "Feature.0004",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\Data\\StoreDbContext.cs"
+          }
+        },
+        {
+          "incidentId": "1d71aa4c-991b-46b4-bfa0-bd22ea904a49",
+          "ruleId": "Feature.1000",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\Global.asax.cs"
+          }
+        },
+        {
+          "incidentId": "5f3520aa-ce1e-4bf1-b936-47e12798944e",
+          "ruleId": "Feature.0003",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\Global.asax.cs"
+          }
+        },
+        {
+          "incidentId": "453bd992-d7b0-4ed0-9288-c57de672b804",
+          "ruleId": "Feature.0003",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\App_Start\\FilterConfig.cs"
+          }
+        },
+        {
+          "incidentId": "b96f6dee-f228-4daa-b997-cb0d52183632",
+          "ruleId": "Feature.0002",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\Global.asax.cs"
+          }
+        },
+        {
+          "incidentId": "d6037e57-747e-43d1-b573-92d47e586908",
+          "ruleId": "Feature.0002",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\App_Start\\RouteConfig.cs"
+          }
+        },
+        {
+          "incidentId": "1e4fc0bf-0cb0-48ae-bdd5-b3e2785b516e",
+          "ruleId": "Api.0001",
+          "description": "System.Web.Mvc.ActionResult is no longer supported. Use Microsoft.AspNetCore.Mvc.ActionResult instead.\n\nAPI is unavailable in net8.0 ",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "public ActionResult Stores()",
+              "protected": "T:System.Web.Mvc.ActionResult"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\Controllers\\HomeController.cs",
+            "snippet": "public ActionResult Stores()",
+            "protectedSnippet": "T:System.Web.Mvc.ActionResult",
+            "label": "T:System.Web.Mvc.ActionResult",
+            "line": 29,
+            "column": 8
+          }
+        },
+        {
+          "incidentId": "55ec0c3f-f32e-4236-b8f7-76e786b59b49",
+          "ruleId": "Api.0001",
+          "description": "System.Web.Mvc.ViewResult is no longer supported. Use Microsoft.AspNetCore.Mvc.ViewResult instead.\n\nAPI is unavailable in net8.0 ",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "return View(stores);",
+              "protected": "T:System.Web.Mvc.ViewResult"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\Controllers\\HomeController.cs",
+            "snippet": "return View(stores);",
+            "protectedSnippet": "T:System.Web.Mvc.ViewResult",
+            "label": "T:System.Web.Mvc.ViewResult",
+            "line": 35,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "940d127e-0309-4455-bd1b-bd804e66056a",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "return View(stores);",
+              "protected": "M:System.Web.Mvc.Controller.View(System.Object)"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\Controllers\\HomeController.cs",
+            "snippet": "return View(stores);",
+            "protectedSnippet": "M:System.Web.Mvc.Controller.View(System.Object)",
+            "label": "M:System.Web.Mvc.Controller.View(System.Object)",
+            "line": 35,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "cd78de02-24a4-4bec-ab72-0e0eeab1e58f",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ViewBag.Message = \u0022This component demonstrates showing stores data\u0022;",
+              "protected": "P:System.Web.Mvc.ControllerBase.ViewBag"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\Controllers\\HomeController.cs",
+            "snippet": "ViewBag.Message = \u0022This component demonstrates showing stores data\u0022;",
+            "protectedSnippet": "P:System.Web.Mvc.ControllerBase.ViewBag",
+            "label": "P:System.Web.Mvc.ControllerBase.ViewBag",
+            "line": 31,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "196ef3d1-de3c-4ec6-87a4-2ffd45d0f073",
+          "ruleId": "Api.0001",
+          "description": "System.Web.Mvc.ActionResult is no longer supported. Use Microsoft.AspNetCore.Mvc.ActionResult instead.\n\nAPI is unavailable in net8.0 ",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "public ActionResult Products()",
+              "protected": "T:System.Web.Mvc.ActionResult"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\Controllers\\HomeController.cs",
+            "snippet": "public ActionResult Products()",
+            "protectedSnippet": "T:System.Web.Mvc.ActionResult",
+            "label": "T:System.Web.Mvc.ActionResult",
+            "line": 20,
+            "column": 8
+          }
+        },
+        {
+          "incidentId": "47e98623-2f87-41e3-acae-875bbd90a89d",
+          "ruleId": "Api.0001",
+          "description": "System.Web.Mvc.ViewResult is no longer supported. Use Microsoft.AspNetCore.Mvc.ViewResult instead.\n\nAPI is unavailable in net8.0 ",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "return View(products);",
+              "protected": "T:System.Web.Mvc.ViewResult"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\Controllers\\HomeController.cs",
+            "snippet": "return View(products);",
+            "protectedSnippet": "T:System.Web.Mvc.ViewResult",
+            "label": "T:System.Web.Mvc.ViewResult",
+            "line": 26,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "fbe9c9d9-204c-46d4-aa06-4c5becb08cfd",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "return View(products);",
+              "protected": "M:System.Web.Mvc.Controller.View(System.Object)"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\Controllers\\HomeController.cs",
+            "snippet": "return View(products);",
+            "protectedSnippet": "M:System.Web.Mvc.Controller.View(System.Object)",
+            "label": "M:System.Web.Mvc.Controller.View(System.Object)",
+            "line": 26,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "a024fe48-ccc3-4980-a097-8fefc4059b8b",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ViewBag.Message = \u0022This component demonstrates showing products data\u0022;",
+              "protected": "P:System.Web.Mvc.ControllerBase.ViewBag"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\Controllers\\HomeController.cs",
+            "snippet": "ViewBag.Message = \u0022This component demonstrates showing products data\u0022;",
+            "protectedSnippet": "P:System.Web.Mvc.ControllerBase.ViewBag",
+            "label": "P:System.Web.Mvc.ControllerBase.ViewBag",
+            "line": 22,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "a9368f64-7939-4325-a406-3b9f8a4b4f32",
+          "ruleId": "Api.0001",
+          "description": "System.Web.Mvc.ActionResult is no longer supported. Use Microsoft.AspNetCore.Mvc.ActionResult instead.\n\nAPI is unavailable in net8.0 ",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "public ActionResult Index()",
+              "protected": "T:System.Web.Mvc.ActionResult"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\Controllers\\HomeController.cs",
+            "snippet": "public ActionResult Index()",
+            "protectedSnippet": "T:System.Web.Mvc.ActionResult",
+            "label": "T:System.Web.Mvc.ActionResult",
+            "line": 15,
+            "column": 8
+          }
+        },
+        {
+          "incidentId": "3a38e4c1-2377-4926-b211-dace29796253",
+          "ruleId": "Api.0001",
+          "description": "System.Web.Mvc.ViewResult is no longer supported. Use Microsoft.AspNetCore.Mvc.ViewResult instead.\n\nAPI is unavailable in net8.0 ",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "return View();",
+              "protected": "T:System.Web.Mvc.ViewResult"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\Controllers\\HomeController.cs",
+            "snippet": "return View();",
+            "protectedSnippet": "T:System.Web.Mvc.ViewResult",
+            "label": "T:System.Web.Mvc.ViewResult",
+            "line": 17,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "2a3f9051-1c02-4e3e-9cae-107ba8799316",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "return View();",
+              "protected": "M:System.Web.Mvc.Controller.View"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\Controllers\\HomeController.cs",
+            "snippet": "return View();",
+            "protectedSnippet": "M:System.Web.Mvc.Controller.View",
+            "label": "M:System.Web.Mvc.Controller.View",
+            "line": 17,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "57e43f3a-c282-4063-b573-ac7d17d247cc",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "public HomeController(IStoreService service)\r\n        {\r\n            _service = service ?? throw new System.ArgumentNullException(nameof(service));\r\n        }",
+              "protected": "M:System.Web.Mvc.Controller.#ctor"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\Controllers\\HomeController.cs",
+            "snippet": "public HomeController(IStoreService service)\r\n        {\r\n            _service = service ?? throw new System.ArgumentNullException(nameof(service));\r\n        }",
+            "protectedSnippet": "M:System.Web.Mvc.Controller.#ctor",
+            "label": "M:System.Web.Mvc.Controller.#ctor",
+            "line": 10,
+            "column": 8
+          }
+        },
+        {
+          "incidentId": "dac5960b-e0b0-495d-9398-647e7eeebc41",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "public HomeController(IStoreService service)\r\n        {\r\n            _service = service ?? throw new System.ArgumentNullException(nameof(service));\r\n        }",
+              "protected": "M:System.Web.Mvc.Controller.#ctor"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\Controllers\\HomeController.cs",
+            "snippet": "public HomeController(IStoreService service)\r\n        {\r\n            _service = service ?? throw new System.ArgumentNullException(nameof(service));\r\n        }",
+            "protectedSnippet": "M:System.Web.Mvc.Controller.#ctor",
+            "label": "M:System.Web.Mvc.Controller.#ctor",
+            "line": 10,
+            "column": 8
+          }
+        },
+        {
+          "incidentId": "4285ab73-2da7-4e74-949a-7953b7fa86df",
+          "ruleId": "Api.0001",
+          "description": "System.Web.Mvc.Controller is no longer supported. Use Microsoft.AspNetCore.Mvc.Controller instead.\n\nAPI is unavailable in net8.0 ",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Controller",
+              "protected": "T:System.Web.Mvc.Controller"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\Controllers\\HomeController.cs",
+            "snippet": "Controller",
+            "protectedSnippet": "T:System.Web.Mvc.Controller",
+            "label": "T:System.Web.Mvc.Controller",
+            "line": 6,
+            "column": 34
+          }
+        },
+        {
+          "incidentId": "d7ece106-be8b-44ad-a54b-478816dcc221",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "public static void RegisterRoutes(RouteCollection routes)",
+              "protected": "T:System.Web.Routing.RouteCollection"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\App_Start\\RouteConfig.cs",
+            "snippet": "public static void RegisterRoutes(RouteCollection routes)",
+            "protectedSnippet": "T:System.Web.Routing.RouteCollection",
+            "label": "T:System.Web.Routing.RouteCollection",
+            "line": 11,
+            "column": 8
+          }
+        },
+        {
+          "incidentId": "a9a754b5-9d23-4726-9002-19b3f520bc5a",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "routes.MapRoute(\r\n                name: \u0022Default\u0022,\r\n                url: \u0022{controller}/{action}/{id}\u0022,\r\n                defaults: new { controller = \u0022Home\u0022, action = \u0022Index\u0022, id = UrlParameter.Optional }\r\n            );",
+              "protected": "T:System.Web.Mvc.UrlParameter"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\App_Start\\RouteConfig.cs",
+            "snippet": "routes.MapRoute(\r\n                name: \u0022Default\u0022,\r\n                url: \u0022{controller}/{action}/{id}\u0022,\r\n                defaults: new { controller = \u0022Home\u0022, action = \u0022Index\u0022, id = UrlParameter.Optional }\r\n            );",
+            "protectedSnippet": "T:System.Web.Mvc.UrlParameter",
+            "label": "T:System.Web.Mvc.UrlParameter",
+            "line": 15,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "36928d4c-834a-4f87-b59c-559c6b05a846",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "routes.MapRoute(\r\n                name: \u0022Default\u0022,\r\n                url: \u0022{controller}/{action}/{id}\u0022,\r\n                defaults: new { controller = \u0022Home\u0022, action = \u0022Index\u0022, id = UrlParameter.Optional }\r\n            );",
+              "protected": "T:System.Web.Mvc.UrlParameter"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\App_Start\\RouteConfig.cs",
+            "snippet": "routes.MapRoute(\r\n                name: \u0022Default\u0022,\r\n                url: \u0022{controller}/{action}/{id}\u0022,\r\n                defaults: new { controller = \u0022Home\u0022, action = \u0022Index\u0022, id = UrlParameter.Optional }\r\n            );",
+            "protectedSnippet": "T:System.Web.Mvc.UrlParameter",
+            "label": "T:System.Web.Mvc.UrlParameter",
+            "line": 15,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "607aee55-d96e-4102-8eed-b8c9b973c550",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "routes.MapRoute(\r\n                name: \u0022Default\u0022,\r\n                url: \u0022{controller}/{action}/{id}\u0022,\r\n                defaults: new { controller = \u0022Home\u0022, action = \u0022Index\u0022, id = UrlParameter.Optional }\r\n            );",
+              "protected": "F:System.Web.Mvc.UrlParameter.Optional"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\App_Start\\RouteConfig.cs",
+            "snippet": "routes.MapRoute(\r\n                name: \u0022Default\u0022,\r\n                url: \u0022{controller}/{action}/{id}\u0022,\r\n                defaults: new { controller = \u0022Home\u0022, action = \u0022Index\u0022, id = UrlParameter.Optional }\r\n            );",
+            "protectedSnippet": "F:System.Web.Mvc.UrlParameter.Optional",
+            "label": "F:System.Web.Mvc.UrlParameter.Optional",
+            "line": 15,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "bac661bd-a238-4ffc-a55b-caae980366de",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "routes.MapRoute(\r\n                name: \u0022Default\u0022,\r\n                url: \u0022{controller}/{action}/{id}\u0022,\r\n                defaults: new { controller = \u0022Home\u0022, action = \u0022Index\u0022, id = UrlParameter.Optional }\r\n            );",
+              "protected": "T:System.Web.Mvc.UrlParameter"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\App_Start\\RouteConfig.cs",
+            "snippet": "routes.MapRoute(\r\n                name: \u0022Default\u0022,\r\n                url: \u0022{controller}/{action}/{id}\u0022,\r\n                defaults: new { controller = \u0022Home\u0022, action = \u0022Index\u0022, id = UrlParameter.Optional }\r\n            );",
+            "protectedSnippet": "T:System.Web.Mvc.UrlParameter",
+            "label": "T:System.Web.Mvc.UrlParameter",
+            "line": 15,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "468d4270-a7fd-44a3-85f4-ebf8eeb24d93",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "routes.MapRoute(\r\n                name: \u0022Default\u0022,\r\n                url: \u0022{controller}/{action}/{id}\u0022,\r\n                defaults: new { controller = \u0022Home\u0022, action = \u0022Index\u0022, id = UrlParameter.Optional }\r\n            );",
+              "protected": "T:System.Web.Mvc.RouteCollectionExtensions"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\App_Start\\RouteConfig.cs",
+            "snippet": "routes.MapRoute(\r\n                name: \u0022Default\u0022,\r\n                url: \u0022{controller}/{action}/{id}\u0022,\r\n                defaults: new { controller = \u0022Home\u0022, action = \u0022Index\u0022, id = UrlParameter.Optional }\r\n            );",
+            "protectedSnippet": "T:System.Web.Mvc.RouteCollectionExtensions",
+            "label": "T:System.Web.Mvc.RouteCollectionExtensions",
+            "line": 15,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "2a671347-528c-4900-9263-e0f03362e0d0",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "routes.MapRoute(\r\n                name: \u0022Default\u0022,\r\n                url: \u0022{controller}/{action}/{id}\u0022,\r\n                defaults: new { controller = \u0022Home\u0022, action = \u0022Index\u0022, id = UrlParameter.Optional }\r\n            );",
+              "protected": "T:System.Web.Routing.Route"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\App_Start\\RouteConfig.cs",
+            "snippet": "routes.MapRoute(\r\n                name: \u0022Default\u0022,\r\n                url: \u0022{controller}/{action}/{id}\u0022,\r\n                defaults: new { controller = \u0022Home\u0022, action = \u0022Index\u0022, id = UrlParameter.Optional }\r\n            );",
+            "protectedSnippet": "T:System.Web.Routing.Route",
+            "label": "T:System.Web.Routing.Route",
+            "line": 15,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "45b1b13f-3cda-47fa-9feb-32f2ddb9af36",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "routes.MapRoute(\r\n                name: \u0022Default\u0022,\r\n                url: \u0022{controller}/{action}/{id}\u0022,\r\n                defaults: new { controller = \u0022Home\u0022, action = \u0022Index\u0022, id = UrlParameter.Optional }\r\n            );",
+              "protected": "M:System.Web.Mvc.RouteCollectionExtensions.MapRoute(System.Web.Routing.RouteCollection,System.String,System.String,System.Object)"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\App_Start\\RouteConfig.cs",
+            "snippet": "routes.MapRoute(\r\n                name: \u0022Default\u0022,\r\n                url: \u0022{controller}/{action}/{id}\u0022,\r\n                defaults: new { controller = \u0022Home\u0022, action = \u0022Index\u0022, id = UrlParameter.Optional }\r\n            );",
+            "protectedSnippet": "M:System.Web.Mvc.RouteCollectionExtensions.MapRoute(System.Web.Routing.RouteCollection,System.String,System.String,System.Object)",
+            "label": "M:System.Web.Mvc.RouteCollectionExtensions.MapRoute(System.Web.Routing.RouteCollection,System.String,System.String,System.Object)",
+            "line": 15,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "24fb0abd-37fd-4e65-bb5d-5ab6bac1d667",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "routes.IgnoreRoute(\u0022{resource}.axd/{*pathInfo}\u0022);",
+              "protected": "T:System.Web.Mvc.RouteCollectionExtensions"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\App_Start\\RouteConfig.cs",
+            "snippet": "routes.IgnoreRoute(\u0022{resource}.axd/{*pathInfo}\u0022);",
+            "protectedSnippet": "T:System.Web.Mvc.RouteCollectionExtensions",
+            "label": "T:System.Web.Mvc.RouteCollectionExtensions",
+            "line": 13,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "5f7cad4e-bd0b-4152-b7f4-b3fa5a9467c0",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "routes.IgnoreRoute(\u0022{resource}.axd/{*pathInfo}\u0022);",
+              "protected": "M:System.Web.Mvc.RouteCollectionExtensions.IgnoreRoute(System.Web.Routing.RouteCollection,System.String)"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\App_Start\\RouteConfig.cs",
+            "snippet": "routes.IgnoreRoute(\u0022{resource}.axd/{*pathInfo}\u0022);",
+            "protectedSnippet": "M:System.Web.Mvc.RouteCollectionExtensions.IgnoreRoute(System.Web.Routing.RouteCollection,System.String)",
+            "label": "M:System.Web.Mvc.RouteCollectionExtensions.IgnoreRoute(System.Web.Routing.RouteCollection,System.String)",
+            "line": 13,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "c3a26a29-df6e-4666-8b56-5bf7c1c9e24f",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "public static void RegisterGlobalFilters(GlobalFilterCollection filters)",
+              "protected": "T:System.Web.Mvc.GlobalFilterCollection"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\App_Start\\FilterConfig.cs",
+            "snippet": "public static void RegisterGlobalFilters(GlobalFilterCollection filters)",
+            "protectedSnippet": "T:System.Web.Mvc.GlobalFilterCollection",
+            "label": "T:System.Web.Mvc.GlobalFilterCollection",
+            "line": 7,
+            "column": 8
+          }
+        },
+        {
+          "incidentId": "f1e9f8eb-5b92-49cb-b6e5-b4af5d2cfda7",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "filters.Add(new HandleErrorAttribute());",
+              "protected": "T:System.Web.Mvc.HandleErrorAttribute"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\App_Start\\FilterConfig.cs",
+            "snippet": "filters.Add(new HandleErrorAttribute());",
+            "protectedSnippet": "T:System.Web.Mvc.HandleErrorAttribute",
+            "label": "T:System.Web.Mvc.HandleErrorAttribute",
+            "line": 9,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "c5f38c31-4023-4f5a-868e-0286ff622b97",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "filters.Add(new HandleErrorAttribute());",
+              "protected": "M:System.Web.Mvc.HandleErrorAttribute.#ctor"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\App_Start\\FilterConfig.cs",
+            "snippet": "filters.Add(new HandleErrorAttribute());",
+            "protectedSnippet": "M:System.Web.Mvc.HandleErrorAttribute.#ctor",
+            "label": "M:System.Web.Mvc.HandleErrorAttribute.#ctor",
+            "line": 9,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "89753b39-f870-41fb-ad6e-17b7f0160f49",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "filters.Add(new HandleErrorAttribute());",
+              "protected": "M:System.Web.Mvc.GlobalFilterCollection.Add(System.Object)"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\App_Start\\FilterConfig.cs",
+            "snippet": "filters.Add(new HandleErrorAttribute());",
+            "protectedSnippet": "M:System.Web.Mvc.GlobalFilterCollection.Add(System.Object)",
+            "label": "M:System.Web.Mvc.GlobalFilterCollection.Add(System.Object)",
+            "line": 9,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "ed4768d1-7ac0-49d7-96aa-c5a6adc9fabc",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "BundleConfig.RegisterBundles(BundleTable.Bundles);",
+              "protected": "T:System.Web.Optimization.BundleTable"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\Global.asax.cs",
+            "snippet": "BundleConfig.RegisterBundles(BundleTable.Bundles);",
+            "protectedSnippet": "T:System.Web.Optimization.BundleTable",
+            "label": "T:System.Web.Optimization.BundleTable",
+            "line": 31,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "641e38f4-193c-4eed-ae52-9f92371666a2",
+          "ruleId": "Api.0001",
+          "description": "Script and style bundling works differently in ASP.NET Core. BundleCollection should be replaced by alternative bundling technologies. For more details see https://docs.microsoft.com/aspnet/core/client-side/bundling-and-minification.\n\nAPI is unavailable in net8.0 ",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "BundleConfig.RegisterBundles(BundleTable.Bundles);",
+              "protected": "T:System.Web.Optimization.BundleCollection"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\Global.asax.cs",
+            "snippet": "BundleConfig.RegisterBundles(BundleTable.Bundles);",
+            "protectedSnippet": "T:System.Web.Optimization.BundleCollection",
+            "label": "T:System.Web.Optimization.BundleCollection",
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://docs.microsoft.com/aspnet/core/client-side/bundling-and-minification",
+                "isCustom": false
+              }
+            ],
+            "line": 31,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "0eaea4c8-8cca-4154-a39f-c5dff7384a4a",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "BundleConfig.RegisterBundles(BundleTable.Bundles);",
+              "protected": "P:System.Web.Optimization.BundleTable.Bundles"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\Global.asax.cs",
+            "snippet": "BundleConfig.RegisterBundles(BundleTable.Bundles);",
+            "protectedSnippet": "P:System.Web.Optimization.BundleTable.Bundles",
+            "label": "P:System.Web.Optimization.BundleTable.Bundles",
+            "line": 31,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "d8ad826c-9b86-4677-9bfb-8ddf872eca9c",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "RouteConfig.RegisterRoutes(RouteTable.Routes);",
+              "protected": "T:System.Web.Routing.RouteTable"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\Global.asax.cs",
+            "snippet": "RouteConfig.RegisterRoutes(RouteTable.Routes);",
+            "protectedSnippet": "T:System.Web.Routing.RouteTable",
+            "label": "T:System.Web.Routing.RouteTable",
+            "line": 30,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "da07a11c-7fa8-4c5a-9aa8-389b9d11197e",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "RouteConfig.RegisterRoutes(RouteTable.Routes);",
+              "protected": "T:System.Web.Routing.RouteCollection"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\Global.asax.cs",
+            "snippet": "RouteConfig.RegisterRoutes(RouteTable.Routes);",
+            "protectedSnippet": "T:System.Web.Routing.RouteCollection",
+            "label": "T:System.Web.Routing.RouteCollection",
+            "line": 30,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "51fcbb96-4f9c-4589-959b-e8bc5f649e5a",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "RouteConfig.RegisterRoutes(RouteTable.Routes);",
+              "protected": "P:System.Web.Routing.RouteTable.Routes"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\Global.asax.cs",
+            "snippet": "RouteConfig.RegisterRoutes(RouteTable.Routes);",
+            "protectedSnippet": "P:System.Web.Routing.RouteTable.Routes",
+            "label": "P:System.Web.Routing.RouteTable.Routes",
+            "line": 30,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "0f1fa46c-add3-4ba7-a487-696d3be43cd7",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "FilterConfig.RegisterGlobalFilters(GlobalFilters.Filters);",
+              "protected": "T:System.Web.Mvc.GlobalFilters"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\Global.asax.cs",
+            "snippet": "FilterConfig.RegisterGlobalFilters(GlobalFilters.Filters);",
+            "protectedSnippet": "T:System.Web.Mvc.GlobalFilters",
+            "label": "T:System.Web.Mvc.GlobalFilters",
+            "line": 29,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "a9d19361-c4ad-4a94-b35a-e6ad453d9a6c",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "FilterConfig.RegisterGlobalFilters(GlobalFilters.Filters);",
+              "protected": "T:System.Web.Mvc.GlobalFilterCollection"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\Global.asax.cs",
+            "snippet": "FilterConfig.RegisterGlobalFilters(GlobalFilters.Filters);",
+            "protectedSnippet": "T:System.Web.Mvc.GlobalFilterCollection",
+            "label": "T:System.Web.Mvc.GlobalFilterCollection",
+            "line": 29,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "8d828e23-1373-48a6-8c74-81da2a02f4cb",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "FilterConfig.RegisterGlobalFilters(GlobalFilters.Filters);",
+              "protected": "P:System.Web.Mvc.GlobalFilters.Filters"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\Global.asax.cs",
+            "snippet": "FilterConfig.RegisterGlobalFilters(GlobalFilters.Filters);",
+            "protectedSnippet": "P:System.Web.Mvc.GlobalFilters.Filters",
+            "label": "P:System.Web.Mvc.GlobalFilters.Filters",
+            "line": 29,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "3b4bd4b9-3233-4c33-bb74-d7a148729c29",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "AreaRegistration.RegisterAllAreas();",
+              "protected": "T:System.Web.Mvc.AreaRegistration"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\Global.asax.cs",
+            "snippet": "AreaRegistration.RegisterAllAreas();",
+            "protectedSnippet": "T:System.Web.Mvc.AreaRegistration",
+            "label": "T:System.Web.Mvc.AreaRegistration",
+            "line": 28,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "3551939b-6932-4ea5-b8c7-e34eb7dbd978",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "AreaRegistration.RegisterAllAreas();",
+              "protected": "M:System.Web.Mvc.AreaRegistration.RegisterAllAreas"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\Global.asax.cs",
+            "snippet": "AreaRegistration.RegisterAllAreas();",
+            "protectedSnippet": "M:System.Web.Mvc.AreaRegistration.RegisterAllAreas",
+            "label": "M:System.Web.Mvc.AreaRegistration.RegisterAllAreas",
+            "line": 28,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "aa1385de-2be2-434c-a605-e225d228fdc6",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "DependencyResolver.SetResolver(new AutofacDependencyResolver(container));",
+              "protected": "T:System.Web.Mvc.DependencyResolver"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\Global.asax.cs",
+            "snippet": "DependencyResolver.SetResolver(new AutofacDependencyResolver(container));",
+            "protectedSnippet": "T:System.Web.Mvc.DependencyResolver",
+            "label": "T:System.Web.Mvc.DependencyResolver",
+            "line": 26,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "c38014d9-5a59-4db7-af2b-02f3e4d2bb1d",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "DependencyResolver.SetResolver(new AutofacDependencyResolver(container));",
+              "protected": "M:System.Web.Mvc.DependencyResolver.SetResolver(System.Web.Mvc.IDependencyResolver)"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\Global.asax.cs",
+            "snippet": "DependencyResolver.SetResolver(new AutofacDependencyResolver(container));",
+            "protectedSnippet": "M:System.Web.Mvc.DependencyResolver.SetResolver(System.Web.Mvc.IDependencyResolver)",
+            "label": "M:System.Web.Mvc.DependencyResolver.SetResolver(System.Web.Mvc.IDependencyResolver)",
+            "line": 26,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "1038156d-f182-49b4-b55f-761add60edb2",
+          "ruleId": "Api.0002",
+          "description": "API is available in package Microsoft.AspNetCore.SystemWebAdapters, 1.4.0. Add package reference to Microsoft.AspNetCore.SystemWebAdapters, 1.4.0",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "HttpApplication",
+              "protected": "M:System.Web.HttpApplication.#ctor"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\Global.asax.cs",
+            "snippet": "HttpApplication",
+            "protectedSnippet": "M:System.Web.HttpApplication.#ctor",
+            "label": "M:System.Web.HttpApplication.#ctor",
+            "properties": {
+              "PackageId": "Microsoft.AspNetCore.SystemWebAdapters",
+              "PackageNewVersion": "1.4.0"
+            },
+            "line": 12,
+            "column": 45
+          }
+        },
+        {
+          "incidentId": "34cc997d-33e0-4b39-889e-e6a9ec5d8495",
+          "ruleId": "Api.0002",
+          "description": "API is available in package Microsoft.AspNetCore.SystemWebAdapters, 1.4.0. Add package reference to Microsoft.AspNetCore.SystemWebAdapters, 1.4.0",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "HttpApplication",
+              "protected": "T:System.Web.HttpApplication"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\Global.asax.cs",
+            "snippet": "HttpApplication",
+            "protectedSnippet": "T:System.Web.HttpApplication",
+            "label": "T:System.Web.HttpApplication",
+            "properties": {
+              "PackageId": "Microsoft.AspNetCore.SystemWebAdapters",
+              "PackageNewVersion": "1.4.0"
+            },
+            "line": 12,
+            "column": 45
+          }
+        },
+        {
+          "incidentId": "b1b81b44-02f2-4580-b932-a430e0d990b0",
+          "ruleId": "Api.0001",
+          "description": "Script and style bundling works differently in ASP.NET Core. BundleCollection should be replaced by alternative bundling technologies. For more details see https://docs.microsoft.com/aspnet/core/client-side/bundling-and-minification.\n\nAPI is unavailable in net8.0 ",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "public static void RegisterBundles(BundleCollection bundles)",
+              "protected": "T:System.Web.Optimization.BundleCollection"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\App_Start\\BundleConfig.cs",
+            "snippet": "public static void RegisterBundles(BundleCollection bundles)",
+            "protectedSnippet": "T:System.Web.Optimization.BundleCollection",
+            "label": "T:System.Web.Optimization.BundleCollection",
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://docs.microsoft.com/aspnet/core/client-side/bundling-and-minification",
+                "isCustom": false
+              }
+            ],
+            "line": 8,
+            "column": 8
+          }
+        },
+        {
+          "incidentId": "3bd13420-b9a1-4452-80e5-6bdef5c764ac",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "bundles.Add(new StyleBundle(\u0022~/Content/css\u0022).Include(\r\n                      \u0022~/Content/bootstrap.css\u0022,\r\n                      \u0022~/Content/site.css\u0022));",
+              "protected": "T:System.Web.Optimization.StyleBundle"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\App_Start\\BundleConfig.cs",
+            "snippet": "bundles.Add(new StyleBundle(\u0022~/Content/css\u0022).Include(\r\n                      \u0022~/Content/bootstrap.css\u0022,\r\n                      \u0022~/Content/site.css\u0022));",
+            "protectedSnippet": "T:System.Web.Optimization.StyleBundle",
+            "label": "T:System.Web.Optimization.StyleBundle",
+            "line": 24,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "e640d4e8-b021-49da-be1c-dc6b66971cd5",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "bundles.Add(new StyleBundle(\u0022~/Content/css\u0022).Include(\r\n                      \u0022~/Content/bootstrap.css\u0022,\r\n                      \u0022~/Content/site.css\u0022));",
+              "protected": "M:System.Web.Optimization.StyleBundle.#ctor(System.String)"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\App_Start\\BundleConfig.cs",
+            "snippet": "bundles.Add(new StyleBundle(\u0022~/Content/css\u0022).Include(\r\n                      \u0022~/Content/bootstrap.css\u0022,\r\n                      \u0022~/Content/site.css\u0022));",
+            "protectedSnippet": "M:System.Web.Optimization.StyleBundle.#ctor(System.String)",
+            "label": "M:System.Web.Optimization.StyleBundle.#ctor(System.String)",
+            "line": 24,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "5a96bdd0-f8fe-4d1f-ae40-3a6f671800a6",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "bundles.Add(new StyleBundle(\u0022~/Content/css\u0022).Include(\r\n                      \u0022~/Content/bootstrap.css\u0022,\r\n                      \u0022~/Content/site.css\u0022));",
+              "protected": "T:System.Web.Optimization.Bundle"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\App_Start\\BundleConfig.cs",
+            "snippet": "bundles.Add(new StyleBundle(\u0022~/Content/css\u0022).Include(\r\n                      \u0022~/Content/bootstrap.css\u0022,\r\n                      \u0022~/Content/site.css\u0022));",
+            "protectedSnippet": "T:System.Web.Optimization.Bundle",
+            "label": "T:System.Web.Optimization.Bundle",
+            "line": 24,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "85753b82-c1c0-4cf7-9e54-572e6f230729",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "bundles.Add(new StyleBundle(\u0022~/Content/css\u0022).Include(\r\n                      \u0022~/Content/bootstrap.css\u0022,\r\n                      \u0022~/Content/site.css\u0022));",
+              "protected": "M:System.Web.Optimization.Bundle.Include(System.String[])"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\App_Start\\BundleConfig.cs",
+            "snippet": "bundles.Add(new StyleBundle(\u0022~/Content/css\u0022).Include(\r\n                      \u0022~/Content/bootstrap.css\u0022,\r\n                      \u0022~/Content/site.css\u0022));",
+            "protectedSnippet": "M:System.Web.Optimization.Bundle.Include(System.String[])",
+            "label": "M:System.Web.Optimization.Bundle.Include(System.String[])",
+            "line": 24,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "ed922974-43c0-4cba-ab49-ebeaeb2dfd1d",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "bundles.Add(new StyleBundle(\u0022~/Content/css\u0022).Include(\r\n                      \u0022~/Content/bootstrap.css\u0022,\r\n                      \u0022~/Content/site.css\u0022));",
+              "protected": "M:System.Web.Optimization.BundleCollection.Add(System.Web.Optimization.Bundle)"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\App_Start\\BundleConfig.cs",
+            "snippet": "bundles.Add(new StyleBundle(\u0022~/Content/css\u0022).Include(\r\n                      \u0022~/Content/bootstrap.css\u0022,\r\n                      \u0022~/Content/site.css\u0022));",
+            "protectedSnippet": "M:System.Web.Optimization.BundleCollection.Add(System.Web.Optimization.Bundle)",
+            "label": "M:System.Web.Optimization.BundleCollection.Add(System.Web.Optimization.Bundle)",
+            "line": 24,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "a79619c3-676a-402c-85da-9196755edbc3",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "bundles.Add(new Bundle(\u0022~/bundles/bootstrap\u0022).Include(\r\n                      \u0022~/Scripts/bootstrap.js\u0022));",
+              "protected": "T:System.Web.Optimization.Bundle"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\App_Start\\BundleConfig.cs",
+            "snippet": "bundles.Add(new Bundle(\u0022~/bundles/bootstrap\u0022).Include(\r\n                      \u0022~/Scripts/bootstrap.js\u0022));",
+            "protectedSnippet": "T:System.Web.Optimization.Bundle",
+            "label": "T:System.Web.Optimization.Bundle",
+            "line": 21,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "80724be5-50bc-41c1-9a3f-aae4f0c1d423",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "bundles.Add(new Bundle(\u0022~/bundles/bootstrap\u0022).Include(\r\n                      \u0022~/Scripts/bootstrap.js\u0022));",
+              "protected": "M:System.Web.Optimization.Bundle.#ctor(System.String)"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\App_Start\\BundleConfig.cs",
+            "snippet": "bundles.Add(new Bundle(\u0022~/bundles/bootstrap\u0022).Include(\r\n                      \u0022~/Scripts/bootstrap.js\u0022));",
+            "protectedSnippet": "M:System.Web.Optimization.Bundle.#ctor(System.String)",
+            "label": "M:System.Web.Optimization.Bundle.#ctor(System.String)",
+            "line": 21,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "312556a0-b2d9-4283-b277-ef8001536f39",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "bundles.Add(new Bundle(\u0022~/bundles/bootstrap\u0022).Include(\r\n                      \u0022~/Scripts/bootstrap.js\u0022));",
+              "protected": "T:System.Web.Optimization.Bundle"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\App_Start\\BundleConfig.cs",
+            "snippet": "bundles.Add(new Bundle(\u0022~/bundles/bootstrap\u0022).Include(\r\n                      \u0022~/Scripts/bootstrap.js\u0022));",
+            "protectedSnippet": "T:System.Web.Optimization.Bundle",
+            "label": "T:System.Web.Optimization.Bundle",
+            "line": 21,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "9ef4fefd-743d-41eb-a3e1-b09a30366925",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "bundles.Add(new Bundle(\u0022~/bundles/bootstrap\u0022).Include(\r\n                      \u0022~/Scripts/bootstrap.js\u0022));",
+              "protected": "M:System.Web.Optimization.Bundle.Include(System.String,System.Web.Optimization.IItemTransform[])"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\App_Start\\BundleConfig.cs",
+            "snippet": "bundles.Add(new Bundle(\u0022~/bundles/bootstrap\u0022).Include(\r\n                      \u0022~/Scripts/bootstrap.js\u0022));",
+            "protectedSnippet": "M:System.Web.Optimization.Bundle.Include(System.String,System.Web.Optimization.IItemTransform[])",
+            "label": "M:System.Web.Optimization.Bundle.Include(System.String,System.Web.Optimization.IItemTransform[])",
+            "line": 21,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "3ec05a6f-dcaa-4031-ad76-047a9162aeaa",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "bundles.Add(new Bundle(\u0022~/bundles/bootstrap\u0022).Include(\r\n                      \u0022~/Scripts/bootstrap.js\u0022));",
+              "protected": "M:System.Web.Optimization.BundleCollection.Add(System.Web.Optimization.Bundle)"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\App_Start\\BundleConfig.cs",
+            "snippet": "bundles.Add(new Bundle(\u0022~/bundles/bootstrap\u0022).Include(\r\n                      \u0022~/Scripts/bootstrap.js\u0022));",
+            "protectedSnippet": "M:System.Web.Optimization.BundleCollection.Add(System.Web.Optimization.Bundle)",
+            "label": "M:System.Web.Optimization.BundleCollection.Add(System.Web.Optimization.Bundle)",
+            "line": 21,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "bed4c0b0-8195-42de-ae93-4495dbf11e98",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "bundles.Add(new ScriptBundle(\u0022~/bundles/modernizr\u0022).Include(\r\n                        \u0022~/Scripts/modernizr-*\u0022));",
+              "protected": "T:System.Web.Optimization.ScriptBundle"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\App_Start\\BundleConfig.cs",
+            "snippet": "bundles.Add(new ScriptBundle(\u0022~/bundles/modernizr\u0022).Include(\r\n                        \u0022~/Scripts/modernizr-*\u0022));",
+            "protectedSnippet": "T:System.Web.Optimization.ScriptBundle",
+            "label": "T:System.Web.Optimization.ScriptBundle",
+            "line": 18,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "0a3008df-a433-4981-a410-ad379b6d8c60",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "bundles.Add(new ScriptBundle(\u0022~/bundles/modernizr\u0022).Include(\r\n                        \u0022~/Scripts/modernizr-*\u0022));",
+              "protected": "M:System.Web.Optimization.ScriptBundle.#ctor(System.String)"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\App_Start\\BundleConfig.cs",
+            "snippet": "bundles.Add(new ScriptBundle(\u0022~/bundles/modernizr\u0022).Include(\r\n                        \u0022~/Scripts/modernizr-*\u0022));",
+            "protectedSnippet": "M:System.Web.Optimization.ScriptBundle.#ctor(System.String)",
+            "label": "M:System.Web.Optimization.ScriptBundle.#ctor(System.String)",
+            "line": 18,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "0d582597-bc48-441b-ba18-ebae51634b48",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "bundles.Add(new ScriptBundle(\u0022~/bundles/modernizr\u0022).Include(\r\n                        \u0022~/Scripts/modernizr-*\u0022));",
+              "protected": "T:System.Web.Optimization.Bundle"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\App_Start\\BundleConfig.cs",
+            "snippet": "bundles.Add(new ScriptBundle(\u0022~/bundles/modernizr\u0022).Include(\r\n                        \u0022~/Scripts/modernizr-*\u0022));",
+            "protectedSnippet": "T:System.Web.Optimization.Bundle",
+            "label": "T:System.Web.Optimization.Bundle",
+            "line": 18,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "58a93c61-e1e8-4160-90e9-44d59f7355ad",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "bundles.Add(new ScriptBundle(\u0022~/bundles/modernizr\u0022).Include(\r\n                        \u0022~/Scripts/modernizr-*\u0022));",
+              "protected": "M:System.Web.Optimization.Bundle.Include(System.String,System.Web.Optimization.IItemTransform[])"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\App_Start\\BundleConfig.cs",
+            "snippet": "bundles.Add(new ScriptBundle(\u0022~/bundles/modernizr\u0022).Include(\r\n                        \u0022~/Scripts/modernizr-*\u0022));",
+            "protectedSnippet": "M:System.Web.Optimization.Bundle.Include(System.String,System.Web.Optimization.IItemTransform[])",
+            "label": "M:System.Web.Optimization.Bundle.Include(System.String,System.Web.Optimization.IItemTransform[])",
+            "line": 18,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "16d73af3-eb02-4b1d-8b26-c1f0a9d92c49",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "bundles.Add(new ScriptBundle(\u0022~/bundles/modernizr\u0022).Include(\r\n                        \u0022~/Scripts/modernizr-*\u0022));",
+              "protected": "M:System.Web.Optimization.BundleCollection.Add(System.Web.Optimization.Bundle)"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\App_Start\\BundleConfig.cs",
+            "snippet": "bundles.Add(new ScriptBundle(\u0022~/bundles/modernizr\u0022).Include(\r\n                        \u0022~/Scripts/modernizr-*\u0022));",
+            "protectedSnippet": "M:System.Web.Optimization.BundleCollection.Add(System.Web.Optimization.Bundle)",
+            "label": "M:System.Web.Optimization.BundleCollection.Add(System.Web.Optimization.Bundle)",
+            "line": 18,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "dac5670d-c0ef-4366-88f0-1a7a9e587ba5",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "bundles.Add(new ScriptBundle(\u0022~/bundles/jqueryval\u0022).Include(\r\n                        \u0022~/Scripts/jquery.validate*\u0022));",
+              "protected": "T:System.Web.Optimization.ScriptBundle"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\App_Start\\BundleConfig.cs",
+            "snippet": "bundles.Add(new ScriptBundle(\u0022~/bundles/jqueryval\u0022).Include(\r\n                        \u0022~/Scripts/jquery.validate*\u0022));",
+            "protectedSnippet": "T:System.Web.Optimization.ScriptBundle",
+            "label": "T:System.Web.Optimization.ScriptBundle",
+            "line": 13,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "eae063ae-43c3-49ea-a863-b7ae612c7b5b",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "bundles.Add(new ScriptBundle(\u0022~/bundles/jqueryval\u0022).Include(\r\n                        \u0022~/Scripts/jquery.validate*\u0022));",
+              "protected": "M:System.Web.Optimization.ScriptBundle.#ctor(System.String)"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\App_Start\\BundleConfig.cs",
+            "snippet": "bundles.Add(new ScriptBundle(\u0022~/bundles/jqueryval\u0022).Include(\r\n                        \u0022~/Scripts/jquery.validate*\u0022));",
+            "protectedSnippet": "M:System.Web.Optimization.ScriptBundle.#ctor(System.String)",
+            "label": "M:System.Web.Optimization.ScriptBundle.#ctor(System.String)",
+            "line": 13,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "d089dcd9-907b-4500-9b42-afb290de4a85",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "bundles.Add(new ScriptBundle(\u0022~/bundles/jqueryval\u0022).Include(\r\n                        \u0022~/Scripts/jquery.validate*\u0022));",
+              "protected": "T:System.Web.Optimization.Bundle"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\App_Start\\BundleConfig.cs",
+            "snippet": "bundles.Add(new ScriptBundle(\u0022~/bundles/jqueryval\u0022).Include(\r\n                        \u0022~/Scripts/jquery.validate*\u0022));",
+            "protectedSnippet": "T:System.Web.Optimization.Bundle",
+            "label": "T:System.Web.Optimization.Bundle",
+            "line": 13,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "03c6dc76-f2e9-4e31-ba4f-c74d829f521e",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "bundles.Add(new ScriptBundle(\u0022~/bundles/jqueryval\u0022).Include(\r\n                        \u0022~/Scripts/jquery.validate*\u0022));",
+              "protected": "M:System.Web.Optimization.Bundle.Include(System.String,System.Web.Optimization.IItemTransform[])"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\App_Start\\BundleConfig.cs",
+            "snippet": "bundles.Add(new ScriptBundle(\u0022~/bundles/jqueryval\u0022).Include(\r\n                        \u0022~/Scripts/jquery.validate*\u0022));",
+            "protectedSnippet": "M:System.Web.Optimization.Bundle.Include(System.String,System.Web.Optimization.IItemTransform[])",
+            "label": "M:System.Web.Optimization.Bundle.Include(System.String,System.Web.Optimization.IItemTransform[])",
+            "line": 13,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "66a50bb5-b41d-4059-9be6-831cff75293a",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "bundles.Add(new ScriptBundle(\u0022~/bundles/jqueryval\u0022).Include(\r\n                        \u0022~/Scripts/jquery.validate*\u0022));",
+              "protected": "M:System.Web.Optimization.BundleCollection.Add(System.Web.Optimization.Bundle)"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\App_Start\\BundleConfig.cs",
+            "snippet": "bundles.Add(new ScriptBundle(\u0022~/bundles/jqueryval\u0022).Include(\r\n                        \u0022~/Scripts/jquery.validate*\u0022));",
+            "protectedSnippet": "M:System.Web.Optimization.BundleCollection.Add(System.Web.Optimization.Bundle)",
+            "label": "M:System.Web.Optimization.BundleCollection.Add(System.Web.Optimization.Bundle)",
+            "line": 13,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "a41d21b0-1115-4b32-a230-aee094959f6d",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "bundles.Add(new ScriptBundle(\u0022~/bundles/jquery\u0022).Include(\r\n                        \u0022~/Scripts/jquery-{version}.js\u0022));",
+              "protected": "T:System.Web.Optimization.ScriptBundle"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\App_Start\\BundleConfig.cs",
+            "snippet": "bundles.Add(new ScriptBundle(\u0022~/bundles/jquery\u0022).Include(\r\n                        \u0022~/Scripts/jquery-{version}.js\u0022));",
+            "protectedSnippet": "T:System.Web.Optimization.ScriptBundle",
+            "label": "T:System.Web.Optimization.ScriptBundle",
+            "line": 10,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "30034982-4a14-4975-a927-432034deff19",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "bundles.Add(new ScriptBundle(\u0022~/bundles/jquery\u0022).Include(\r\n                        \u0022~/Scripts/jquery-{version}.js\u0022));",
+              "protected": "M:System.Web.Optimization.ScriptBundle.#ctor(System.String)"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\App_Start\\BundleConfig.cs",
+            "snippet": "bundles.Add(new ScriptBundle(\u0022~/bundles/jquery\u0022).Include(\r\n                        \u0022~/Scripts/jquery-{version}.js\u0022));",
+            "protectedSnippet": "M:System.Web.Optimization.ScriptBundle.#ctor(System.String)",
+            "label": "M:System.Web.Optimization.ScriptBundle.#ctor(System.String)",
+            "line": 10,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "249aa05b-174a-43ac-be24-eaad6a44dfb7",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "bundles.Add(new ScriptBundle(\u0022~/bundles/jquery\u0022).Include(\r\n                        \u0022~/Scripts/jquery-{version}.js\u0022));",
+              "protected": "T:System.Web.Optimization.Bundle"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\App_Start\\BundleConfig.cs",
+            "snippet": "bundles.Add(new ScriptBundle(\u0022~/bundles/jquery\u0022).Include(\r\n                        \u0022~/Scripts/jquery-{version}.js\u0022));",
+            "protectedSnippet": "T:System.Web.Optimization.Bundle",
+            "label": "T:System.Web.Optimization.Bundle",
+            "line": 10,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "2dc9d1eb-2be9-428c-b3ff-f1cfe49a1f2a",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "bundles.Add(new ScriptBundle(\u0022~/bundles/jquery\u0022).Include(\r\n                        \u0022~/Scripts/jquery-{version}.js\u0022));",
+              "protected": "M:System.Web.Optimization.Bundle.Include(System.String,System.Web.Optimization.IItemTransform[])"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\App_Start\\BundleConfig.cs",
+            "snippet": "bundles.Add(new ScriptBundle(\u0022~/bundles/jquery\u0022).Include(\r\n                        \u0022~/Scripts/jquery-{version}.js\u0022));",
+            "protectedSnippet": "M:System.Web.Optimization.Bundle.Include(System.String,System.Web.Optimization.IItemTransform[])",
+            "label": "M:System.Web.Optimization.Bundle.Include(System.String,System.Web.Optimization.IItemTransform[])",
+            "line": 10,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "b32725c8-d61b-4730-84ab-f771a3185edb",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "src\\eShopLite.StoreFx\\eShopLite.StoreFx.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "bundles.Add(new ScriptBundle(\u0022~/bundles/jquery\u0022).Include(\r\n                        \u0022~/Scripts/jquery-{version}.js\u0022));",
+              "protected": "M:System.Web.Optimization.BundleCollection.Add(System.Web.Optimization.Bundle)"
+            },
+            "kind": "File",
+            "path": "src\\eShopLite.StoreFx\\App_Start\\BundleConfig.cs",
+            "snippet": "bundles.Add(new ScriptBundle(\u0022~/bundles/jquery\u0022).Include(\r\n                        \u0022~/Scripts/jquery-{version}.js\u0022));",
+            "protectedSnippet": "M:System.Web.Optimization.BundleCollection.Add(System.Web.Optimization.Bundle)",
+            "label": "M:System.Web.Optimization.BundleCollection.Add(System.Web.Optimization.Bundle)",
+            "line": 10,
+            "column": 12
+          }
+        }
+      ],
+      "features": [
+        {
+          "featureId": "SystemWeb",
+          "incidents": [
+            "b32725c8-d61b-4730-84ab-f771a3185edb",
+            "2dc9d1eb-2be9-428c-b3ff-f1cfe49a1f2a",
+            "249aa05b-174a-43ac-be24-eaad6a44dfb7",
+            "30034982-4a14-4975-a927-432034deff19",
+            "a41d21b0-1115-4b32-a230-aee094959f6d",
+            "66a50bb5-b41d-4059-9be6-831cff75293a",
+            "03c6dc76-f2e9-4e31-ba4f-c74d829f521e",
+            "d089dcd9-907b-4500-9b42-afb290de4a85",
+            "eae063ae-43c3-49ea-a863-b7ae612c7b5b",
+            "dac5670d-c0ef-4366-88f0-1a7a9e587ba5",
+            "16d73af3-eb02-4b1d-8b26-c1f0a9d92c49",
+            "58a93c61-e1e8-4160-90e9-44d59f7355ad",
+            "0d582597-bc48-441b-ba18-ebae51634b48",
+            "0a3008df-a433-4981-a410-ad379b6d8c60",
+            "bed4c0b0-8195-42de-ae93-4495dbf11e98",
+            "3ec05a6f-dcaa-4031-ad76-047a9162aeaa",
+            "9ef4fefd-743d-41eb-a3e1-b09a30366925",
+            "312556a0-b2d9-4283-b277-ef8001536f39",
+            "80724be5-50bc-41c1-9a3f-aae4f0c1d423",
+            "a79619c3-676a-402c-85da-9196755edbc3",
+            "ed922974-43c0-4cba-ab49-ebeaeb2dfd1d",
+            "85753b82-c1c0-4cf7-9e54-572e6f230729",
+            "5a96bdd0-f8fe-4d1f-ae40-3a6f671800a6",
+            "e640d4e8-b021-49da-be1c-dc6b66971cd5",
+            "3bd13420-b9a1-4452-80e5-6bdef5c764ac",
+            "b1b81b44-02f2-4580-b932-a430e0d990b0",
+            "34cc997d-33e0-4b39-889e-e6a9ec5d8495",
+            "1038156d-f182-49b4-b55f-761add60edb2",
+            "c38014d9-5a59-4db7-af2b-02f3e4d2bb1d",
+            "aa1385de-2be2-434c-a605-e225d228fdc6",
+            "3551939b-6932-4ea5-b8c7-e34eb7dbd978",
+            "3b4bd4b9-3233-4c33-bb74-d7a148729c29",
+            "8d828e23-1373-48a6-8c74-81da2a02f4cb",
+            "a9d19361-c4ad-4a94-b35a-e6ad453d9a6c",
+            "0f1fa46c-add3-4ba7-a487-696d3be43cd7",
+            "51fcbb96-4f9c-4589-959b-e8bc5f649e5a",
+            "da07a11c-7fa8-4c5a-9aa8-389b9d11197e",
+            "d8ad826c-9b86-4677-9bfb-8ddf872eca9c",
+            "0eaea4c8-8cca-4154-a39f-c5dff7384a4a",
+            "641e38f4-193c-4eed-ae52-9f92371666a2",
+            "ed4768d1-7ac0-49d7-96aa-c5a6adc9fabc",
+            "89753b39-f870-41fb-ad6e-17b7f0160f49",
+            "c5f38c31-4023-4f5a-868e-0286ff622b97",
+            "f1e9f8eb-5b92-49cb-b6e5-b4af5d2cfda7",
+            "c3a26a29-df6e-4666-8b56-5bf7c1c9e24f",
+            "5f7cad4e-bd0b-4152-b7f4-b3fa5a9467c0",
+            "24fb0abd-37fd-4e65-bb5d-5ab6bac1d667",
+            "45b1b13f-3cda-47fa-9feb-32f2ddb9af36",
+            "2a671347-528c-4900-9263-e0f03362e0d0",
+            "468d4270-a7fd-44a3-85f4-ebf8eeb24d93",
+            "bac661bd-a238-4ffc-a55b-caae980366de",
+            "607aee55-d96e-4102-8eed-b8c9b973c550",
+            "36928d4c-834a-4f87-b59c-559c6b05a846",
+            "a9a754b5-9d23-4726-9002-19b3f520bc5a",
+            "d7ece106-be8b-44ad-a54b-478816dcc221",
+            "4285ab73-2da7-4e74-949a-7953b7fa86df",
+            "dac5960b-e0b0-495d-9398-647e7eeebc41",
+            "57e43f3a-c282-4063-b573-ac7d17d247cc",
+            "2a3f9051-1c02-4e3e-9cae-107ba8799316",
+            "3a38e4c1-2377-4926-b211-dace29796253",
+            "a9368f64-7939-4325-a406-3b9f8a4b4f32",
+            "a024fe48-ccc3-4980-a097-8fefc4059b8b",
+            "fbe9c9d9-204c-46d4-aa06-4c5becb08cfd",
+            "47e98623-2f87-41e3-acae-875bbd90a89d",
+            "196ef3d1-de3c-4ec6-87a4-2ffd45d0f073",
+            "cd78de02-24a4-4bec-ab72-0e0eeab1e58f",
+            "940d127e-0309-4455-bd1b-bd804e66056a",
+            "55ec0c3f-f32e-4236-b8f7-76e786b59b49",
+            "1e4fc0bf-0cb0-48ae-bdd5-b3e2785b516e"
+          ]
+        }
+      ]
+    }
+  ],
+  "rules": {
+    "NuGet.0002": {
+      "id": "NuGet.0002",
+      "isFeature": false,
+      "description": "NuGet package upgrade is recommended for selected target framework.\n\nStandard .NET packages are recommended to have versions matching version of .NET that project targets.\n\nSome other packages also are known to work better for selected target frameworks.",
+      "label": "NuGet package upgrade is recommended",
+      "severity": "Potential",
+      "effort": 1,
+      "links": [
+        {
+          "url": "https://go.microsoft.com/fwlink/?linkid=2262530",
+          "isCustom": false
+        }
+      ]
+    },
+    "NuGet.0001": {
+      "id": "NuGet.0001",
+      "isFeature": false,
+      "description": "NuGet package is incompatible with selected target framework.\n\nPackage needs to be upgraded to a version supporting selected project target framework. If there no new package versions supporting new target framework, different package needs to be used and all code needs to be upgraded to new API.",
+      "label": "NuGet package is incompatible",
+      "severity": "Mandatory",
+      "effort": 1,
+      "links": [
+        {
+          "url": "https://go.microsoft.com/fwlink/?linkid=2262529",
+          "isCustom": false
+        }
+      ]
+    },
+    "NuGet.0003": {
+      "id": "NuGet.0003",
+      "isFeature": false,
+      "description": "NuGet package functionality is included with framework reference.\n\nPackage needs to be removed.",
+      "label": "NuGet package functionality is included with framework reference",
+      "severity": "Mandatory",
+      "effort": 1,
+      "links": [
+        {
+          "url": "https://go.microsoft.com/fwlink/?linkid=2262609",
+          "isCustom": false
+        }
+      ]
+    },
+    "NuGet.0005": {
+      "id": "NuGet.0005",
+      "isFeature": false,
+      "description": "NuGet package is deprecated.\n\nGo to its documentation and if there is a guidance for replacement of functionality provided by this package.",
+      "label": "NuGet package is deprecated",
+      "severity": "Optional",
+      "effort": 1,
+      "links": [
+        {
+          "url": "https://go.microsoft.com/fwlink/?linkid=2262531",
+          "isCustom": false
+        }
+      ]
+    },
+    "Project.0001": {
+      "id": "Project.0001",
+      "isFeature": false,
+      "description": "Project file needs to be converted to SDK-style. Modern .NET framework projects require a change in the project file format and use SDK corresponding to project flavor and functionality.",
+      "label": "Project file needs to be converted to SDK-style",
+      "severity": "Mandatory",
+      "effort": 1,
+      "links": [
+        {
+          "title": "Overview of porting from .NET Framework to .NET",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2265227",
+          "isCustom": false
+        },
+        {
+          "title": ".NET project SDKs",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2265226",
+          "isCustom": false
+        }
+      ]
+    },
+    "Project.0002": {
+      "id": "Project.0002",
+      "isFeature": false,
+      "description": "Project\u0027s target framework(s) needs to be changed to the new target framework that you selected for this upgrade.\n\nDuring upgrade target framework will be adjusted to corresponding platform when applicable. In some cases project would result in multiple target frameworks after the upgrade if it was using features that now have their own platforms in modern .NET frameworks (windows, iOS, Android etc).",
+      "label": "Project\u0027s target framework(s) needs to be changed",
+      "severity": "Mandatory",
+      "effort": 1,
+      "links": [
+        {
+          "title": "Overview of porting from .NET Framework to .NET",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2265227",
+          "isCustom": false
+        },
+        {
+          "title": ".NET project SDKs",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2265226",
+          "isCustom": false
+        }
+      ]
+    },
+    "Feature.0001": {
+      "id": "Feature.0001",
+      "isFeature": true,
+      "description": "System.Web.Optimization bundling and minification is not supported in .NET Core and should be replaced with actual html tags pointing to content files.",
+      "label": "System.Web.Optimization bundling and minification is not supported in .NET Core and should be replaced with actual html tags pointing to content files",
+      "severity": "Mandatory",
+      "effort": 1,
+      "links": [
+        {
+          "url": "https://go.microsoft.com/fwlink/?linkid=2265227",
+          "isCustom": false
+        }
+      ]
+    },
+    "Feature.0006": {
+      "id": "Feature.0006",
+      "isFeature": true,
+      "description": "Convert from Autofac to ASP.NET Core dependency injection.",
+      "label": "Convert from Autofac to ASP.NET Core dependency injection",
+      "severity": "Mandatory",
+      "effort": 1,
+      "links": [
+        {
+          "url": "https://go.microsoft.com/fwlink/?linkid=2265227",
+          "isCustom": false
+        }
+      ]
+    },
+    "Feature.0004": {
+      "id": "Feature.0004",
+      "isFeature": true,
+      "description": "Classic EntityFramework initialization needs to be adjusted in .NET Core.",
+      "label": "Classic EntityFramework initialization needs to be adjusted in .NET Core",
+      "severity": "Mandatory",
+      "effort": 1,
+      "links": [
+        {
+          "url": "https://go.microsoft.com/fwlink/?linkid=2265227",
+          "isCustom": false
+        }
+      ]
+    },
+    "Feature.1000": {
+      "id": "Feature.1000",
+      "isFeature": true,
+      "description": "Convert application initialization code from Global.asax.cs to .NET Core and clean up Global.asax.cs.",
+      "label": "Convert application initialization code from Global.asax.cs to .NET Core and clean up Global.asax.cs",
+      "severity": "Mandatory",
+      "effort": 1,
+      "links": [
+        {
+          "url": "https://go.microsoft.com/fwlink/?linkid=2265227",
+          "isCustom": false
+        }
+      ]
+    },
+    "Feature.0003": {
+      "id": "Feature.0003",
+      "isFeature": true,
+      "description": "GlobalFilterCollection is not supported in .NET Core and needs to be converted to the corresponding middleware registrations on the application object.",
+      "label": "GlobalFilterCollection is not supported in .NET Core and needs to be converted to the corresponding middleware registrations on the application object",
+      "severity": "Mandatory",
+      "effort": 1,
+      "links": [
+        {
+          "url": "https://go.microsoft.com/fwlink/?linkid=2265227",
+          "isCustom": false
+        }
+      ]
+    },
+    "Feature.0002": {
+      "id": "Feature.0002",
+      "isFeature": true,
+      "description": "Routes registration via RouteCollection is not supported in .NET Core and needs to be converted to the route mappings on the application object.",
+      "label": "Routes registration via RouteCollection is not supported in .NET Core and needs to be converted to the route mappings on the application object",
+      "severity": "Mandatory",
+      "effort": 1,
+      "links": [
+        {
+          "url": "https://go.microsoft.com/fwlink/?linkid=2265227",
+          "isCustom": false
+        }
+      ]
+    },
+    "Api.0001": {
+      "id": "Api.0001",
+      "isFeature": false,
+      "description": "API is binary incompatible for selected .NET version: affects existing binaries, often requiring recompilation, because the API has changed in a way that prevents older binaries from loading or executing.",
+      "label": "Binary incompatible for selected .NET version",
+      "severity": "Mandatory",
+      "effort": 1,
+      "links": [
+        {
+          "title": "Breaking changes in .NET",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2262679",
+          "isCustom": false
+        }
+      ]
+    },
+    "Api.0002": {
+      "id": "Api.0002",
+      "isFeature": false,
+      "description": "API is source incompatible for selected .NET version: requires code changes to compile successfully when targeting a new version, such as removing obsolete APIs or changing method signatures.",
+      "label": "Source incompatible for selected .NET version",
+      "severity": "Potential",
+      "effort": 1,
+      "links": [
+        {
+          "title": "Breaking changes in .NET",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2262679",
+          "isCustom": false
+        }
+      ]
+    },
+    "SystemWeb": {
+      "id": "SystemWeb",
+      "isFeature": false,
+      "description": "Legacy ASP.NET Framework APIs for web applications (System.Web.*) that don\u0027t exist in ASP.NET Core due to architectural differences. ASP.NET Core represents a complete redesign of the web framework. Migrate to ASP.NET Core equivalents or consider System.Web.Adapters package for compatibility.",
+      "label": "ASP.NET Framework (System.Web)",
+      "severity": "Mandatory",
+      "effort": 4,
+      "links": [
+        {
+          "title": "Migrate from ASP.NET to ASP.NET Core",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2341905",
+          "isCustom": false
+        }
+      ]
+    }
+  }
+}
