@@ -8,6 +8,8 @@ builder.Services.AddHttpForwarder();
 
 // Add services to the container.
 builder.Services.AddControllersWithViews();
+builder.Services.AddRazorPages();
+builder.Services.AddServerSideBlazor();
 
 // Register Entity Framework 6 DbContext
 builder.Services.AddScoped<IStoreDbContext, StoreDbContext>(serviceProvider =>
@@ -24,6 +26,7 @@ var app = builder.Build();
 
 if (!app.Environment.IsDevelopment())
 {
+    app.UseExceptionHandler("/Error");
     app.UseHsts();
 }
 
@@ -34,7 +37,8 @@ app.UseRouting();
 app.UseAuthorization();
 app.UseSystemWebAdapters();
 
-app.MapDefaultControllerRoute();
-app.MapForwarder("/{**catch-all}", app.Configuration["ProxyTo"]!).Add(static builder => ((RouteEndpointBuilder)builder).Order = int.MaxValue);
+app.MapControllers();
+app.MapBlazorHub();
+app.MapFallbackToPage("/_Host");
 
 app.Run();

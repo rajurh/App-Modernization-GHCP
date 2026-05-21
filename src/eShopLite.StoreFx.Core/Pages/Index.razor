@@ -1,0 +1,72 @@
+@page "/"
+
+<PageTitle>Home - eShopLite</PageTitle>
+
+<div class="row mb-4">
+    <div class="col-12">
+        <h1 class="display-4">Welcome to eShopLite</h1>
+        <p class="lead">Your modern outdoor equipment store, now powered by Blazor and .NET 10</p>
+        <a href="products" class="btn btn-primary btn-lg">Browse Products</a>
+    </div>
+</div>
+
+<div class="row g-4">
+    <div class="col-md-4">
+        <div class="card h-100">
+            <div class="card-body">
+                <h5 class="card-title">
+                    <i class="bi bi-cart3"></i> Our Products
+                </h5>
+                <p class="card-text">
+                    Discover our curated selection of outdoor equipment. From camping gear to hiking essentials, 
+                    we have everything you need for your next adventure.
+                </p>
+                <a href="products" class="btn btn-outline-primary">View Products</a>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card h-100">
+            <div class="card-body">
+                <h5 class="card-title">
+                    <i class="bi bi-shop"></i> Store Locations
+                </h5>
+                <p class="card-text">
+                    Visit one of our retail locations to see our products in person. 
+                    Our knowledgeable staff is ready to help you find the perfect gear.
+                </p>
+                <a href="stores" class="btn btn-outline-primary">Find Stores</a>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card h-100">
+            <div class="card-body">
+                <h5 class="card-title">
+                    <i class="bi bi-lightning-charge"></i> Modern Technology
+                </h5>
+                <p class="card-text">
+                    Built with cutting-edge technology: Blazor Server, ASP.NET Core 10, and Entity Framework 6. 
+                    Experience fast, interactive, and reliable shopping.
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    .card {
+        border: 1px solid #dee2e6;
+        transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+
+    .card-title i {
+        color: #0d6efd;
+        margin-right: 0.5rem;
+    }
+</style>
