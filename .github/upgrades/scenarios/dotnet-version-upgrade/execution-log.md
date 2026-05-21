@@ -23,3 +23,8 @@
 
 ✅ Data layer migrated — StoreDbContext and models (Product, StoreInfo) copied to Core project. Updated for .NET Core: removed Database.SetInitializer, refactored seeding to SeedDatabase() method, added connection string DI. Newtonsoft.Json 13.0.4 added. Builds successfully.
 
+
+## [2026-05-21 22:06] 04.03-business-logic
+
+✅ Business logic migrated — StoreService copied to Core project with only namespace updates. Zero API incompatibilities. Service registered in DI and ready for controller injection. Builds successfully.
+

@@ -1,5 +1,6 @@
 
 using eShopLite.StoreFx.Core.Data;
+using eShopLite.StoreFx.Core.Services;
 
 var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddSystemWebAdapters();
@@ -16,8 +17,7 @@ builder.Services.AddScoped<IStoreDbContext, StoreDbContext>(serviceProvider =>
 });
 
 // Register business services
-// Note: IStoreService and StoreService will be migrated in subtask 04.03
-// builder.Services.AddScoped<IStoreService, StoreService>();
+builder.Services.AddScoped<IStoreService, StoreService>();
 
 var app = builder.Build();
 

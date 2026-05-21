@@ -1,6 +1,6 @@
 # Migration Progress
 
-**Progress**: 5/12 tasks complete <progress value="42" max="100"></progress> 42%
+**Progress**: 6/12 tasks complete <progress value="50" max="100"></progress> 50%
 **Status**: In Progress - Task 04-migrate-eshoplite-core
 
 ## Tasks
@@ -11,7 +11,7 @@
 - 🔄 04-migrate-eshoplite-core: Migrate web application to ASP.NET Core ([Content](tasks/04-migrate-eshoplite-core/task.md))
    - ✅ 04.01-infrastructure: Migrate infrastructure and configuration ([Content](tasks/04.01-infrastructure/task.md), [Progress](tasks/04.01-infrastructure/progress-details.md))
    - ✅ 04.02-data-layer: Migrate data access layer ([Content](tasks/04.02-data-layer/task.md), [Progress](tasks/04.02-data-layer/progress-details.md))
-   - 🔲 04.03-business-logic: Migrate business logic services
+   - ✅ 04.03-business-logic: Migrate business logic services ([Content](tasks/04.03-business-logic/task.md), [Progress](tasks/04.03-business-logic/progress-details.md))
    - 🔲 04.04-controllers: Migrate MVC controller
    - 🔲 04.05-remove-bundling: Remove System.Web.Optimization bundling
    - 🔲 04.06-validation: Final backend validation
