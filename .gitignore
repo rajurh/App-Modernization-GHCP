@@ -109,3 +109,8 @@ coverage.*
 
 # Ensure gitignore itself isn't ignored accidentally
 !.gitignore
+
+# SQLite database
+*.db
+*.db-shm
+*.db-wal

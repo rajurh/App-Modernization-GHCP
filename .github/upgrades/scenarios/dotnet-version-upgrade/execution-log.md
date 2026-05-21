@@ -48,3 +48,8 @@
 
 ✅ Blazor migration complete — Replaced MVC Razor views with Blazor Server components. Created 4 page components (Index, Products, Stores, Error), MainLayout, App.razor, _Host.cshtml. Updated Program.cs with Blazor services and routing. Migrated static assets to wwwroot (9 images, site.css). Removed redundant package. Builds with zero errors and zero warnings.
 
+
+## [2026-05-21 22:41] 06-migrate-sqlite
+
+✅ SQLite migration complete — Replaced SQL Server LocalDB with SQLite (System.Data.SQLite.EF6 2.0.3). Updated connection string to filename, DbContext to use SQLiteConnection, Program.cs to resolve path and auto-create/seed DB on startup. Zero install deployment enabled. Zero errors and warnings.
+

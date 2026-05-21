@@ -11,18 +11,27 @@ builder.Services.AddControllersWithViews();
 builder.Services.AddRazorPages();
 builder.Services.AddServerSideBlazor();
 
-// Register Entity Framework 6 DbContext
+// Register Entity Framework 6 DbContext with SQLite
+// Connection string value is the .db filename; resolved to ContentRootPath at runtime
 builder.Services.AddScoped<IStoreDbContext, StoreDbContext>(serviceProvider =>
 {
-    var connectionString = builder.Configuration.GetConnectionString("StoreDbContext") 
+    var dbFileName = builder.Configuration.GetConnectionString("StoreDbContext")
         ?? throw new InvalidOperationException("Connection string 'StoreDbContext' not found.");
-    return new StoreDbContext(connectionString);
+    var dbPath = Path.Combine(builder.Environment.ContentRootPath, dbFileName);
+    return new StoreDbContext(dbPath);
 });
 
 // Register business services
 builder.Services.AddScoped<IStoreService, StoreService>();
 
 var app = builder.Build();
+
+// Ensure SQLite database exists and is seeded on startup
+using (var scope = app.Services.CreateScope())
+{
+    var ctx = scope.ServiceProvider.GetRequiredService<IStoreDbContext>() as StoreDbContext;
+    ctx?.EnsureCreated();
+}
 
 if (!app.Environment.IsDevelopment())
 {
@@ -42,3 +51,4 @@ app.MapBlazorHub();
 app.MapFallbackToPage("/_Host");
 
 app.Run();
+

@@ -1,6 +1,7 @@
 using System.Collections.Generic;
 using System.Data.Entity;
 using System.Data.Entity.ModelConfiguration.Conventions;
+using System.Data.SQLite;
 
 using eShopLite.StoreFx.Core.Models;
 
@@ -15,10 +16,12 @@ namespace eShopLite.StoreFx.Core.Data
 
     public class StoreDbContext : DbContext, IStoreDbContext
     {
-        public StoreDbContext(string connectionString) : base(connectionString)
+        // EF6 + SQLite on .NET Core requires passing an open SQLiteConnection
+        public StoreDbContext(string databasePath)
+            : base(new SQLiteConnection($"Data Source={databasePath};Version=3;"), contextOwnsConnection: true)
         {
-            // Note: Database.SetInitializer is not called here for .NET Core
-            // Database seeding will be handled via EF Core migrations or manual seeding logic
+            // Disable database initializer — handled manually via EnsureCreated()
+            Database.SetInitializer<StoreDbContext>(null);
         }
 
         public DbSet<Product> Products { get; set; } = null!;
@@ -29,9 +32,18 @@ namespace eShopLite.StoreFx.Core.Data
             modelBuilder.Conventions.Remove<PluralizingTableNameConvention>();
         }
 
-        // Seed method for manual database initialization
-        // Call this explicitly after creating the context if database needs seeding
-        public void SeedDatabase()
+        // Creates schema and seeds data if database is empty
+        public void EnsureCreated()
+        {
+            Database.CreateIfNotExists();
+
+            if (!Products.Any())
+            {
+                SeedDatabase();
+            }
+        }
+
+        private void SeedDatabase()
         {
             var products = new List<Product>
             {
@@ -48,7 +60,7 @@ namespace eShopLite.StoreFx.Core.Data
 
             products.ForEach(p => Products.Add(p));
 
-            var stores = new List<StoreInfo>()
+            var stores = new List<StoreInfo>
             {
                 new StoreInfo { Id = 1, Name = "Seattle Store", City = "Seattle", State = "WA", Hours = "Mon-Sat 9am-9pm" },
                 new StoreInfo { Id = 2, Name = "Portland Store", City = "Portland", State = "OR", Hours = "Mon-Sat 10am-8pm" },
