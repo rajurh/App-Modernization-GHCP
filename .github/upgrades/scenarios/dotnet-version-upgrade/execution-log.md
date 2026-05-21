@@ -33,3 +33,8 @@
 
 ✅ Controller migrated — HomeController copied to Core project. Fixed 14 API incompatibilities: changed namespace from System.Web.Mvc to Microsoft.AspNetCore.Mvc, updated return types to IActionResult. Constructor injection preserved. Builds successfully.
 
+
+## [2026-05-21 22:10] 04.05-remove-bundling
+
+✅ Bundling removal verified — No System.Web.Optimization references in Core project. BundleConfig.cs never migrated (by design). Static file middleware already configured. Blazor (Task 05) will handle assets directly without bundling.
+

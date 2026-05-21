@@ -3,7 +3,7 @@
   "operationId": "9d25bbc8-2996-4a99-bfad-59e9bf15d714",
   "description": "Upgrade .NET projects to newer .NET versions",
   "startTime": "2026-05-21T09:05:31.7964878Z",
-  "lastUpdateTime": "2026-05-21T10:08:47.0183405Z",
+  "lastUpdateTime": "2026-05-21T10:10:45.3380586Z",
   "properties": {
     "UpgradeTargetFramework": "net10.0",
     "taskStates": {
@@ -14,7 +14,8 @@
       "04.01-infrastructure": "Completed",
       "04.02-data-layer": "Completed",
       "04.03-business-logic": "Completed",
-      "04.04-controllers": "Completed"
+      "04.04-controllers": "Completed",
+      "04.05-remove-bundling": "Completed"
     }
   },
   "folderPath": ""
