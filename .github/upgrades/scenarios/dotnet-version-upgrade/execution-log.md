@@ -8,3 +8,8 @@
 
 ✅ SDK-style conversion complete — eShopLite.StoreFx converted from legacy format to SDK-style while maintaining net48 target. Fixed SDK reference (Microsoft.NET.Sdk.Web → Microsoft.NET.Sdk), restored missing System.Web.Optimization package, removed packages.config. Solution builds successfully.
 
+
+## [2026-05-21 21:56] 03-scaffold-eshoplite-core
+
+✅ ASP.NET Core project scaffolded — Created eShopLite.StoreFx.Core (net10.0) with YARP reverse proxy. Configured to forward requests to old app at http://localhost:59274. SystemWebAdapters 2.3.0 and YARP 2.3.0 packages added. Solution builds successfully. Ready for incremental migration.
+

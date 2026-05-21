@@ -3,6 +3,7 @@
     <TargetFramework>net48</TargetFramework>
     <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
     <OutputPath>bin\</OutputPath>
+      <_MigrateToProjectGuid>1BE7B8C0-68F1-42E4-B8A7-C4EC9C92F046</_MigrateToProjectGuid>
   </PropertyGroup>
   <ItemGroup>
     <Reference Include="Autofac, Version=8.3.0.0, Culture=neutral, PublicKeyToken=17863af14b0044da, processorArchitecture=MSIL">
