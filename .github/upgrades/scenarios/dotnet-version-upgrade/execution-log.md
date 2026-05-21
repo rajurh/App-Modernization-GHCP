@@ -28,3 +28,8 @@
 
 ✅ Business logic migrated — StoreService copied to Core project with only namespace updates. Zero API incompatibilities. Service registered in DI and ready for controller injection. Builds successfully.
 
+
+## [2026-05-21 22:08] 04.04-controllers
+
+✅ Controller migrated — HomeController copied to Core project. Fixed 14 API incompatibilities: changed namespace from System.Web.Mvc to Microsoft.AspNetCore.Mvc, updated return types to IActionResult. Constructor injection preserved. Builds successfully.
+
